@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, Target, Users, Zap, Briefcase, Code, Lightbulb, Rocket } from 'lucide-react';
+import { ArrowLeft, Target, Users, Zap, Briefcase, Code, Lightbulb, Rocket, Calendar, MapPin, Play } from 'lucide-react';
 import { ContactButton } from './ContactButton';
 import { Navigation } from './Navigation';
 
@@ -21,15 +21,70 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Main About Content */}
+      {/* Experience Section */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-              <div className="space-y-6">
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience</h2>
+            
+            <div className="grid md:grid-cols-2 gap-12 items-start">
+              <div>
                 <p className="text-lg text-gray-600 leading-relaxed">
                   With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale.
                 </p>
+              </div>
+              
+              {/* Mini Timeline */}
+              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl">
+                <h3 className="text-xl font-bold text-gray-900 mb-6">Career Milestones</h3>
+                <div className="space-y-6">
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2020 - Present</div>
+                      <div className="text-gray-600">Independent Consultant</div>
+                      <div className="text-sm text-gray-500">Strategic design consulting & product leadership</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2015 - 2020</div>
+                      <div className="text-gray-600">Senior Product Design Lead</div>
+                      <div className="text-sm text-gray-500">Led design teams at scale-up companies</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2010 - 2015</div>
+                      <div className="text-gray-600">Product Manager & Designer</div>
+                      <div className="text-sm text-gray-500">Built foundational product and design expertise</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">Key Achievement</div>
+                      <div className="text-gray-600">15+ Years Experience</div>
+                      <div className="text-sm text-gray-500">Startups to enterprises across B2B & B2C</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* My Approach Section */}
+      <section className="py-20 bg-gradient-to-br from-neutral-50 to-primary-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">My Approach</h2>
+            
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="space-y-6">
                 <p className="text-lg text-gray-600 leading-relaxed">
                   My approach combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
                 </p>
@@ -37,7 +92,7 @@ export const AboutPage: React.FC = () => {
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
               </div>
-              <div className="bg-gradient-to-br from-primary-50 to-accent-50 p-8 rounded-2xl">
+              <div className="bg-white p-8 rounded-2xl shadow-lg border border-primary-100">
                 <div className="space-y-6">
                   <div className="flex items-center space-x-3">
                     <Target className="w-6 h-6 text-primary-500" />
@@ -54,6 +109,94 @@ export const AboutPage: React.FC = () => {
                   <div className="flex items-center space-x-3">
                     <Briefcase className="w-6 h-6 text-secondary-500" />
                     <span className="font-semibold text-gray-900">Hands-on Execution</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Past Talks Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Past Talks</h2>
+            
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl border border-gray-100">
+                <div className="flex items-start space-x-4 mb-4">
+                  <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Design Systems Conference 2023</h3>
+                    <p className="text-gray-600 mb-3">"Building AI-Powered Design Workflows"</p>
+                    <div className="flex items-center space-x-4">
+                      <div className="flex items-center text-sm text-gray-500">
+                        <MapPin className="w-4 h-4 mr-1" />
+                        San Francisco, CA
+                      </div>
+                      <a href="#" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
+                        <Play className="w-4 h-4 mr-1" />
+                        Watch Video
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl border border-gray-100">
+                <div className="flex items-start space-x-4 mb-4">
+                  <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Product Leadership Summit 2022</h3>
+                    <p className="text-gray-600 mb-3">"Data-Informed Decision Making in Product Design"</p>
+                    <div className="flex items-center space-x-4">
+                      <div className="flex items-center text-sm text-gray-500">
+                        <MapPin className="w-4 h-4 mr-1" />
+                        Virtual Event
+                      </div>
+                      <a href="#" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
+                        <Play className="w-4 h-4 mr-1" />
+                        Watch Video
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl border border-gray-100">
+                <div className="flex items-start space-x-4 mb-4">
+                  <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">UX Week 2021</h3>
+                    <p className="text-gray-600 mb-3">"Scaling Design Teams: From Startup to Enterprise"</p>
+                    <div className="flex items-center space-x-4">
+                      <div className="flex items-center text-sm text-gray-500">
+                        <MapPin className="w-4 h-4 mr-1" />
+                        New York, NY
+                      </div>
+                      <span className="text-sm text-gray-400">Video unavailable</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl border border-gray-100">
+                <div className="flex items-start space-x-4 mb-4">
+                  <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Innovation Workshop 2020</h3>
+                    <p className="text-gray-600 mb-3">"The Future of Human-Centered Design"</p>
+                    <div className="flex items-center space-x-4">
+                      <div className="flex items-center text-sm text-gray-500">
+                        <MapPin className="w-4 h-4 mr-1" />
+                        Austin, TX
+                      </div>
+                      <a href="#" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
+                        <Play className="w-4 h-4 mr-1" />
+                        Watch Video
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
