@@ -15,7 +15,7 @@ export const Navigation: React.FC<NavigationProps> = ({
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const baseClasses = variant === 'transparent' 
-    ? 'bg-black/40 backdrop-blur-sm border-b border-white/10'
+    ? 'bg-black/60 backdrop-blur-sm border-b border-white/10'
     : 'bg-white border-b border-gray-200';
 
   const logoClasses = variant === 'transparent' 
