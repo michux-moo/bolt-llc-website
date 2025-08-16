@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, Linkedin } from 'lucide-react';
 
 interface LinkedInLinkProps {
   variant?: 'nav' | 'footer';
@@ -25,7 +25,9 @@ export const LinkedInLink: React.FC<LinkedInLinkProps> = ({
       target="_blank" 
       rel="noopener noreferrer" 
       className={`${baseClasses} ${variantClasses[variant]} ${className}`}
+      aria-label="Visit LinkedIn profile"
     >
+      <Linkedin className="w-5 h-5 mr-3" />
       LinkedIn <ExternalLink className="w-4 h-4 ml-1" />
     </a>
   );
