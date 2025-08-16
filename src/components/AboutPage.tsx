@@ -1,0 +1,141 @@
+import React from 'react';
+import { ArrowLeft, Target, Users, Zap, Briefcase, Code, Lightbulb, Rocket } from 'lucide-react';
+import { ContactButton } from './ContactButton';
+import { Navigation } from './Navigation';
+
+export const AboutPage: React.FC = () => {
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Navigation */}
+      <Navigation variant="solid" className="sticky top-0 z-50" />
+
+      {/* Hero Section */}
+      <section className="py-20 bg-gradient-to-br from-primary-50 to-neutral-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto text-center">
+            <h1 className="text-5xl font-bold text-primary-900 mb-6">About Michelle</h1>
+            <p className="text-xl text-primary-700 leading-relaxed">
+              Transforming product visions into reality through strategic design, data-informed insights, and innovative thinking
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Main About Content */}
+      <section className="py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+              <div className="space-y-6">
+                <p className="text-lg text-gray-600 leading-relaxed">
+                  With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale.
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed">
+                  My approach combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed">
+                  What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
+                </p>
+              </div>
+              <div className="bg-gradient-to-br from-primary-50 to-accent-50 p-8 rounded-2xl">
+                <div className="space-y-6">
+                  <div className="flex items-center space-x-3">
+                    <Target className="w-6 h-6 text-primary-500" />
+                    <span className="font-semibold text-gray-900">Strategic Product Thinking</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Users className="w-6 h-6 text-teal-500" />
+                    <span className="font-semibold text-gray-900">Team Leadership & Coaching</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Zap className="w-6 h-6 text-accent-500" />
+                    <span className="font-semibold text-gray-900">AI Integration & Innovation</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Briefcase className="w-6 h-6 text-secondary-500" />
+                    <span className="font-semibold text-gray-900">Hands-on Execution</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* AI & Innovation Section */}
+      <section className="py-20 bg-gradient-to-br from-accent-50 to-teal-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">AI integration & future-forward thinking</h2>
+            
+            <div className="grid md:grid-cols-3 gap-8 mb-12">
+              <div className="text-center">
+                <div className="bg-white p-6 rounded-2xl shadow-sm mb-4">
+                  <Zap className="w-12 h-12 text-accent-500 mx-auto" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">AI workflow integration</h3>
+                <p className="text-gray-600">
+                  Helping teams integrate AI tools into their daily workflows, from ideation to execution, maximizing productivity and innovation.
+                </p>
+              </div>
+              
+              <div className="text-center">
+                <div className="bg-white p-6 rounded-2xl shadow-sm mb-4">
+                  <Code className="w-12 h-12 text-teal-500 mx-auto" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Agentic AI prototyping</h3>
+                <p className="text-gray-600">
+                  Specializing in agentic AI systems that can autonomously perform complex tasks, moving beyond simple chatbot interactions.
+                </p>
+              </div>
+              
+              <div className="text-center">
+                <div className="bg-white p-6 rounded-2xl shadow-sm mb-4">
+                  <Rocket className="w-12 h-12 text-primary-500 mx-auto" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Future-ready design</h3>
+                <p className="text-gray-600">
+                  Creating products and experiences that anticipate tomorrow's needs while solving today's problems effectively.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-2xl shadow-lg">
+              <div className="flex items-start space-x-4">
+                <Lightbulb className="w-8 h-8 text-accent-500 flex-shrink-0 mt-1" />
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">Building the future, today</h3>
+                  <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+                    My experience with AI goes beyond theoretical knowledge. I actively build and prototype with cutting-edge AI technologies, 
+                    understanding both their potential and limitations. This hands-on approach allows me to guide teams in making informed 
+                    decisions about AI integration that deliver real business value.
+                  </p>
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    Whether it's implementing AI-powered features in existing products, designing entirely new AI-native experiences, 
+                    or helping teams understand how to work alongside AI tools, I bring practical expertise that bridges the gap between 
+                    possibility and reality.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto">
+            <h2 className="text-4xl font-bold text-white mb-6">Ready to transform your product vision?</h2>
+            <p className="text-xl text-primary-100 mb-8 leading-relaxed">
+              Let's discuss how strategic design and innovative thinking can drive your business forward.
+            </p>
+            <ContactButton className="bg-white text-primary-900 hover:bg-gray-100 px-10 py-5 text-xl font-semibold">
+              Start the conversation
+            </ContactButton>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};

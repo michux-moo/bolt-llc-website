@@ -1,0 +1,46 @@
+import React from 'react';
+import { ChevronRight, Mail } from 'lucide-react';
+
+interface ContactButtonProps {
+  variant?: 'primary' | 'secondary' | 'footer';
+  children?: React.ReactNode;
+  className?: string;
+}
+
+export const ContactButton: React.FC<ContactButtonProps> = ({ 
+  variant = 'primary', 
+  children,
+  className = '' 
+}) => {
+  const email = 'michelleheffronllc@gmail.com';
+  
+  const baseClasses = 'font-semibold transition-colors inline-flex items-center';
+  
+  const variantClasses = {
+    primary: 'bg-primary-500 text-white px-8 py-4 rounded-lg text-lg hover:bg-primary-600',
+    secondary: 'bg-teal-500 text-white px-8 py-4 rounded-lg text-lg hover:bg-teal-600',
+    footer: 'bg-primary-500 text-white px-6 py-3 rounded-lg hover:bg-primary-600'
+  };
+
+  const defaultText = {
+    primary: 'Contact Me',
+    secondary: 'Schedule Your Free Discovery Call',
+    footer: 'Start a Conversation'
+  };
+
+  const defaultIcon = {
+    primary: <ChevronRight className="w-5 h-5 ml-2" />,
+    secondary: <Mail className="w-5 h-5 ml-2" />,
+    footer: <ChevronRight className="w-4 h-4 ml-2" />
+  };
+
+  return (
+    <a 
+      href={`mailto:${email}`} 
+      className={`${baseClasses} ${variantClasses[variant]} ${className}`}
+    >
+      {children || defaultText[variant]}
+      {defaultIcon[variant]}
+    </a>
+  );
+};
