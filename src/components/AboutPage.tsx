@@ -130,7 +130,7 @@ export const AboutPage: React.FC = () => {
             <p className="text-xl text-primary-100 mb-8 leading-relaxed">
               Let's discuss how strategic design and innovative thinking can drive your business forward.
             </p>
-            <ContactButton className="bg-white text-primary-900 hover:bg-gray-100 px-10 py-5 text-xl font-semibold">
+            <ContactButton className="bg-primary-500 text-white hover:bg-primary-600 px-10 py-5 text-xl font-semibold">
               Start the conversation
             </ContactButton>
           </div>
