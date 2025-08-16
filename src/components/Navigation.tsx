@@ -59,9 +59,9 @@ export const Navigation: React.FC<NavigationProps> = ({
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-8 flex-shrink-0">
-            <a href="/about" className={`${linkClasses} transition-colors`}>About</a>
-            <a href="/services" className={`${linkClasses} transition-colors`}>Services</a>
-            <BlogLink variant="nav" className={linkClasses} />
+            <a href="/about" className={`${linkClasses} transition-colors font-bold`}>About</a>
+            <a href="/services" className={`${linkClasses} transition-colors font-bold`}>Services</a>
+            <BlogLink variant="nav" className={`${linkClasses} font-bold`} />
             <ContactButton className="px-4 py-2 text-sm" />
           </div>
 
