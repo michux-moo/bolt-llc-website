@@ -41,25 +41,59 @@ export const AboutPage: React.FC = () => {
                   <div className="flex items-start space-x-4">
                     <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
                     <div>
-                      <div className="font-semibold text-gray-900">2020 - Present</div>
+                      <div className="font-semibold text-gray-900">2024 - Present</div>
                       <div className="text-gray-600">Independent Consultant</div>
-                      <div className="text-sm text-gray-500">Strategic design consulting & product leadership</div>
+                      <div className="text-sm text-gray-500">Strategic design consulting, product leadership, and AI explorer. I've worked primarily with AI startups. I'm currently also working with a large healthcare company to spin up a new, modern project.</div>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
                     <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
                     <div>
-                      <div className="font-semibold text-gray-900">2015 - 2020</div>
-                      <div className="text-gray-600">Senior Product Design Lead</div>
-                      <div className="text-sm text-gray-500">Led design teams at scale-up companies</div>
+                      <div className="font-semibold text-gray-900">2019 - 2024</div>
+                      <div className="text-gray-600">Head of Product & Design, Pluralsight Flow</div>
+                      <div className="text-sm text-gray-500">Designed key experiences to support enterprise growth, then grew and led the design team and design culture, transformed the company to product-led, designed and executed toward the product vision, helped the company scale, then took on leading product, research, design, and ops.</div>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
                     <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
                     <div>
-                      <div className="font-semibold text-gray-900">2010 - 2015</div>
-                      <div className="text-gray-600">Product Manager & Designer</div>
-                      <div className="text-sm text-gray-500">Built foundational product and design expertise</div>
+                      <div className="font-semibold text-gray-900">2017 - 2019</div>
+                      <div className="text-gray-600">Staff UX Designer, Qualcomm Life</div>
+                      <div className="text-sm text-gray-500">Researched and designed highly complex, data-driven workflows to admin bedside patient monitors for hospitals. These complied with complex technical constraints & patient health risk assessments.</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2015 - 2017</div>
+                      <div className="text-gray-600">Design Manager & Founding UX Designer, Neatly (pre-seed startup)</div>
+                      <div className="text-sm text-gray-500">Researched and designed highly complex, data-driven workflows to admin bedside patient monitors for hospitals. These complied with complex technical constraints & patient health risk assessments.</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2014 - 2015</div>
+                      <div className="text-gray-600">UX Architect, Piksel (client: AT&T Uverse.com)</div>
+                      <div className="text-sm text-gray-500">Collaborate closely with client’s product team to design best-in-class experiences for search and browse, live events, product/player pages,
+and more, using research and user data, that met the user and business needs and the client’s budget.</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2009 - 2014</div>
+                      <div className="text-gray-600">Lead UX designer/PM, Websense</div>
+                      <div className="text-sm text-gray-500">Led UX team transi?on into agile development framework & build UX research ops to include 400+ par?cipants, while being PM and designer
+for 9 scrum teams (in China) simultaneously across 3 network security products.</div>
+                    </div>
+                  </div>
+                  <div className="flex items-start space-x-4">
+                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <div className="font-semibold text-gray-900">2010</div>
+                      <div className="text-gray-600">Cognitive science, Human Computer Interaction, UC San Diego</div>
+                      <div className="text-sm text-gray-500">As part of gaining my degree, I worked in labs doing research on learning modalities in preschool and college-aged students, using interactive games, eye tracking, and on site observations. Also, I designed websites, researched and prototyped a mini-fridge, and spent hours researching, analyzing and then translating that research into products that solved real problems, within real-world constraints.</div>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
