@@ -53,8 +53,27 @@ export const AboutPage: React.FC = () => {
                 <p className="text-lg text-gray-600 leading-relaxed">
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
+              </div> 
+              <div className="bg-white p-8 rounded-2xl shadow-lg border border-primary-100">
+                <div className="space-y-6">
+                  <div className="flex items-center space-x-3">
+                    <Target className="w-6 h-6 text-primary-500" />
+                    <span className="font-semibold text-gray-900">Strategic Product Thinking</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Users className="w-6 h-6 text-teal-500" />
+                    <span className="font-semibold text-gray-900">Team Leadership & Coaching</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Zap className="w-6 h-6 text-accent-500" />
+                    <span className="font-semibold text-gray-900">AI Integration & Innovation</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Briefcase className="w-6 h-6 text-secondary-500" />
+                    <span className="font-semibold text-gray-900">Hands-on Execution</span>
+                  </div>
+                </div>
               </div>
-             
             </div>
           </div>
         </div>
