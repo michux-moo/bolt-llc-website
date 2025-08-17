@@ -75,10 +75,10 @@ function App() {
       <Hero />
 
       {/* About Section */}
-      <section className="py-20 bg-gradient-to-br from-neutral-50 to-primary-50">
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-primary-900 mb-12 text-center">About me</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">About me</h2>
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <p className="text-lg text-gray-600 leading-relaxed">
@@ -90,29 +90,29 @@ function App() {
                 <div className="pt-4">
                   <button
                     onClick={() => handleNavigation('about')}
-                    className="inline-flex items-center text-primary-600 hover:text-primary-700 font-semibold transition-colors"
+                    className="inline-flex items-center text-primary-500 hover:text-primary-600 font-semibold transition-colors"
                   >
                     Learn more about my experience
                     <ArrowRight className="w-5 h-5 ml-2" />
                   </button>
                 </div>
               </div>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border border-primary-100">
+              <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
                 <div className="space-y-6">
                   <div className="flex items-center space-x-3">
                     <Target className="w-6 h-6 text-primary-500" />
                     <span className="font-semibold text-gray-900">Strategic product thinking</span>
                   </div>
                   <div className="flex items-center space-x-3">
-                    <Users className="w-6 h-6 text-teal-500" />
+                    <Users className="w-6 h-6 text-secondary-500" />
                     <span className="font-semibold text-gray-900">Team leadership & coaching</span>
                   </div>
                   <div className="flex items-center space-x-3">
-                    <Zap className="w-6 h-6 text-accent-500" />
+                    <Zap className="w-6 h-6 text-teal-500" />
                     <span className="font-semibold text-gray-900">AI integration & innovation</span>
                   </div>
                   <div className="flex items-center space-x-3">
-                    <Briefcase className="w-6 h-6 text-secondary-500" />
+                    <Briefcase className="w-6 h-6 text-accent-500" />
                     <span className="font-semibold text-gray-900">Hands-on Execution</span>
                   </div>
                 </div>
@@ -134,7 +134,7 @@ function App() {
           
           <div className="grid md:grid-cols-2 gap-8">
             {services.map((service, index) => (
-              <div key={index} className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-shadow border border-gray-100">
+              <div key={index} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-shadow border border-gray-200">
                 <div className="text-primary-500 mb-4">
                   {service.icon}
                 </div>
@@ -173,7 +173,7 @@ function App() {
       */}
 
       {/* Portfolio Section */}
-      <section className="py-20 bg-gradient-to-br from-neutral-50 to-gray-50">
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Companies I've worked with</h2>
@@ -184,7 +184,7 @@ function App() {
           
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {companies.map((company, index) => (
-              <div key={index} className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100">
+              <div key={index} className="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-200">
                 <div className="text-center">
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">{company.name}</h3>
                   <p className="text-gray-600 leading-relaxed">{company.description}</p>

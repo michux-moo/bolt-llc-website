@@ -4,54 +4,54 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Primary Brand Colors (from your palette)
+        // Updated Brand Colors - Deep Purple & Turquoise Theme
         primary: {
-          50: '#f0f4f8',
-          100: '#d9e6f2',
-          200: '#b3cce5',
-          300: '#8db3d8',
-          400: '#6699cb',
-          500: '#003459', // Deep navy blue (now primary)
-          600: '#002a47',
-          700: '#002035',
-          800: '#001529',
-          900: '#000b1d',
+          50: '#faf5ff',
+          100: '#f3e8ff',
+          200: '#e9d5ff',
+          300: '#d8b4fe',
+          400: '#c084fc',
+          500: '#4c1d95', // Deep purple (primary)
+          600: '#3c1a78',
+          700: '#2d135b',
+          800: '#1e0d3e',
+          900: '#0f0621',
         },
         secondary: {
-          50: '#e6f7ff',
-          100: '#bae7ff',
-          200: '#91d5ff',
-          300: '#69c0ff',
-          400: '#40a9ff',
-          500: '#8F2D56', // Updated burgundy/wine color
-          600: '#7a2649',
-          700: '#651f3c',
-          800: '#50182f',
-          900: '#3b1122',
+          50: '#ecfeff',
+          100: '#cffafe',
+          200: '#a5f3fc',
+          300: '#67e8f9',
+          400: '#22d3ee',
+          500: '#0f766e', // Deep turquoise (secondary)
+          600: '#0d5f5a',
+          700: '#0a4845',
+          800: '#073130',
+          900: '#041a1b',
         },
         accent: {
-          50: '#e6f9ff',
-          100: '#b3ecff',
-          200: '#80dfff',
-          300: '#4dd2ff',
-          400: '#1ac5ff',
-          500: '#0081a7', // Medium blue
-          600: '#006d8f',
-          700: '#005977',
-          800: '#00455f',
-          900: '#003147',
+          50: '#f0f9ff',
+          100: '#e0f2fe',
+          200: '#bae6fd',
+          300: '#7dd3fc',
+          400: '#38bdf8',
+          500: '#0ea5e9', // Light blue accent
+          600: '#0284c7',
+          700: '#0369a1',
+          800: '#075985',
+          900: '#0c4a6e',
         },
         teal: {
-          50: '#e6fffc',
-          100: '#b3fff6',
-          200: '#80fff0',
-          300: '#4dffea',
-          400: '#1affe4',
-          500: '#00afb9', // Teal
-          600: '#009aa3',
-          700: '#00858d',
-          800: '#007077',
-          900: '#005b61',
+          50: '#f0fdfa',
+          100: '#ccfbf1',
+          200: '#99f6e4',
+          300: '#5eead4',
+          400: '#2dd4bf',
+          500: '#14b8a6', // Bright teal
+          600: '#0d9488',
+          700: '#0f766e',
+          800: '#115e59',
+          900: '#134e4a',
         },
         neutral: {
           50: '#f8fafc',
@@ -59,11 +59,38 @@ export default {
           200: '#e2e8f0',
           300: '#cbd5e1',
           400: '#94a3b8',
-          500: '#A9D6E5', // Light blue-gray
-          600: '#8bb8c7',
-          700: '#6d9aa9',
-          800: '#4f7c8b',
-          900: '#315e6d',
+          500: '#64748b', // Neutral gray
+          600: '#475569',
+          700: '#334155',
+          800: '#1e293b',
+          900: '#0f172a',
+        },
+        // Dark theme specific colors
+        dark: {
+          50: '#f8fafc',
+          100: '#f1f5f9',
+          200: '#e2e8f0',
+          300: '#cbd5e1',
+          400: '#94a3b8',
+          500: '#64748b',
+          600: '#475569',
+          700: '#334155',
+          800: '#1e293b',
+          900: '#0f172a',
+        },
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-in-out',
+        'slide-in': 'slideIn 0.3s ease-out',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        slideIn: {
+          '0%': { transform: 'translateY(10px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
         },
       },
     },
