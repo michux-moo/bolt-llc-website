@@ -107,7 +107,7 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
           </div>
         </div>
         
-        <div className={`border-t ${getBorderClasses()} mt-4 pt-8 text-center`}>
+        <div className={`border-t ${getBorderClasses()} mt-12 pt-2 text-center`}>
           <p className={getTextClasses()}>
             © 2025 MHeffron Product and Design Consulting. All rights reserved. | Building exceptional products, one strategy at a time.
           </p>
