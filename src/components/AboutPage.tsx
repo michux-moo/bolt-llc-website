@@ -31,6 +31,7 @@ export const AboutPage: React.FC = () => {
               <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
                 With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale. 
               </p>
+              
               <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
                 From my experience working in diverse industries and company cultures has led me to the perspective that a customer’s experience encompasses every touchpoint with the brand, marke?ng, sales, product, etc. I’ve learned that building cross-functional partnerships and collabora?on, bringing diverse perspec?ves together and a culture of user-first thinking creates the best outcomes for our users & business. 
               </p>
