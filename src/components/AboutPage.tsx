@@ -10,7 +10,7 @@ export const AboutPage: React.FC = () => {
       <Navigation variant="dark" className="sticky top-0 z-50" />
 
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-primary-900 via-dark-900 to-secondary-900">
+      <section className="py-20 bg-gradient-to-br from-primary-800 via-dark-800 to-secondary-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl font-bold text-white mb-6">Hi, I'm Michelle</h1>
