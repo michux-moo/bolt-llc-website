@@ -204,7 +204,7 @@ export const AboutPage: React.FC = () => {
                     <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
                     <div className="flex-1">
                       <h3 className="text-xl font-bold text-gray-900 mb-2">Pluralsight Virtual Experience Summit</h3>
-                      <p className="text-gray-600 mb-3">"Pluralsight Flow Keynote, Leveraging DORA metrics to improve developer lives and business outcomes"</p>
+                      <p className="text-gray-600 mb-3">"Walking your user's holistic journey"</p>
                       <div className="flex items-center space-x-4">
                         <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
