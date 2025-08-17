@@ -25,12 +25,11 @@ export const AboutPage: React.FC = () => {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience & Perspective</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience & perspective</h2>
             
             <div className="text-center">
               <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
                 With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale. 
-                
               </p>
               <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
                 From my experience working in diverse industries and company cultures has led me to the perspective that a customer's experience encompasses every touchpoint with the brand, marke?ng, sales, product, etc. I've learned that building cross-functional partnerships and collabora?on, bringing diverse perspec?ves together and a culture of user-first thinking creates the best outcomes for our users & business. 
@@ -44,7 +43,7 @@ export const AboutPage: React.FC = () => {
       <section className="py-20 bg-gradient-to-br from-neutral-50 to-primary-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">My Approach</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">My approach</h2>
             
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
@@ -84,21 +83,21 @@ export const AboutPage: React.FC = () => {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Past Talks</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Past talks</h2>
             
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl border border-gray-100">
                 <div className="flex items-start space-x-4 mb-4">
                   <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">Design Systems Conference 2023</h3>
-                    <p className="text-gray-600 mb-3">"Building AI-Powered Design Workflows"</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">SDXD May Meetup: AI Design Tools Lightning Talks, 2025</h3>
+                    <p className="text-gray-600 mb-3">"Lessons learned from AI prototyping at work"</p>
                     <div className="flex items-center space-x-4">
                       <div className="flex items-center text-sm text-gray-500">
                         <MapPin className="w-4 h-4 mr-1" />
-                        San Francisco, CA
+                        San Diego, CA
                       </div>
-                      <a href="#" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
+                      <a href="https://youtu.be/XqZeNlW0MXo" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
                         <Play className="w-4 h-4 mr-1" />
                         Watch Video
                       </a>
@@ -111,14 +110,31 @@ export const AboutPage: React.FC = () => {
                 <div className="flex items-start space-x-4 mb-4">
                   <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">Product Leadership Summit 2022</h3>
-                    <p className="text-gray-600 mb-3">"Data-Informed Decision Making in Product Design"</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Flow Customer Group Best Practices, 2023</h3>
+                    <p className="text-gray-600 mb-3">"Data-Driven Product Reviews"</p>
                     <div className="flex items-center space-x-4">
                       <div className="flex items-center text-sm text-gray-500">
                         <MapPin className="w-4 h-4 mr-1" />
                         Virtual Event
                       </div>
-                      <a href="#" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
+                      <span className="text-sm text-gray-400">Video unavailable</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl border border-gray-100">
+                <div className="flex items-start space-x-4 mb-4">
+                  <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Pluralsight Navigate, 2022</h3>
+                    <p className="text-gray-600 mb-3">"Pluralsight Flow Keynote, Leveraging DORA metrics to improve developer lives and business outcomes"</p>
+                    <div className="flex items-center space-x-4">
+                      <div className="flex items-center text-sm text-gray-500">
+                        <MapPin className="w-4 h-4 mr-1" />
+                        Austin, TX
+                      </div>
+                       <a href="https://www.youtube.com/watch?v=2CWbZi8Unwc&list=PLif6_xhXJh4Qvh2DU8DzzEN9crUW2RbNw&index=9&t=2255s" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
                         <Play className="w-4 h-4 mr-1" />
                         Watch Video
                       </a>
@@ -131,12 +147,12 @@ export const AboutPage: React.FC = () => {
                 <div className="flex items-start space-x-4 mb-4">
                   <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">UX Week 2021</h3>
-                    <p className="text-gray-600 mb-3">"Scaling Design Teams: From Startup to Enterprise"</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Global Vista UX Best Practices Summit, 2022</h3>
+                    <p className="text-gray-600 mb-3">"Transforming to a user-centric organization"</p>
                     <div className="flex items-center space-x-4">
                       <div className="flex items-center text-sm text-gray-500">
                         <MapPin className="w-4 h-4 mr-1" />
-                        New York, NY
+                        Austin, TX
                       </div>
                       <span className="text-sm text-gray-400">Video unavailable</span>
                     </div>
@@ -148,17 +164,14 @@ export const AboutPage: React.FC = () => {
                 <div className="flex items-start space-x-4 mb-4">
                   <Calendar className="w-6 h-6 text-primary-500 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">Innovation Workshop 2020</h3>
-                    <p className="text-gray-600 mb-3">"The Future of Human-Centered Design"</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Pluralsight Virtual Experience Summit, 2020</h3>
+                    <p className="text-gray-600 mb-3">"Walking your user's holistic journey"</p>
                     <div className="flex items-center space-x-4">
                       <div className="flex items-center text-sm text-gray-500">
                         <MapPin className="w-4 h-4 mr-1" />
-                        Austin, TX
+                        Virtual Event
                       </div>
-                      <a href="#" className="flex items-center text-primary-600 hover:text-primary-700 text-sm font-medium">
-                        <Play className="w-4 h-4 mr-1" />
-                        Watch Video
-                      </a>
+                      <span className="text-sm text-gray-400">Video unavailable</span>
                     </div>
                   </div>
                 </div>
@@ -172,7 +185,7 @@ export const AboutPage: React.FC = () => {
       <section className="py-20 bg-gradient-to-br from-accent-50 to-teal-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">AI integration & future-forward thinking</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Using and building with AI</h2>
             
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               <div className="text-center">
@@ -181,7 +194,7 @@ export const AboutPage: React.FC = () => {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">AI workflow integration</h3>
                 <p className="text-gray-600">
-                  Helping teams integrate AI tools into their daily workflows, from ideation to execution, maximizing productivity and innovation.
+                  Helping teams integrate AI tools into their daily workflows, from ideation to execution, maximizing productivity and innovation, while avoiding common pitfalls and risk.
                 </p>
               </div>
               
@@ -201,7 +214,7 @@ export const AboutPage: React.FC = () => {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Future-ready design</h3>
                 <p className="text-gray-600">
-                  Creating products and experiences that anticipate tomorrow's needs while solving today's problems effectively.
+                  Creating products and experiences that anticipate tomorrow's technologies while solving today's problems effectively. Please, don't just shoehorn in another chatbot. AI is a technology, use it where it makes sense to solve real problems in ways we couldn't before.
                 </p>
               </div>
             </div>
