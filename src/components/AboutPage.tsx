@@ -36,7 +36,7 @@ export const AboutPage: React.FC = () => {
               
               {/* Mini Timeline */}
               <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl">
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Career Milestones</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-6">Career Path</h3>
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
                     <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
