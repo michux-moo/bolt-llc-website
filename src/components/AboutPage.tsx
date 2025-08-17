@@ -67,7 +67,7 @@ export const AboutPage: React.FC = () => {
                     <div>
                       <div className="font-semibold text-gray-900">2015 - 2017</div>
                       <div className="text-gray-600">Design Manager & Founding UX Designer, Neatly (pre-seed startup)</div>
-                      <div className="text-sm text-gray-500">Researched and designed highly complex, data-driven workflows to admin bedside patient monitors for hospitals. These complied with complex technical constraints & patient health risk assessments.</div>
+                      <div className="text-sm text-gray-500">Led a design team of 4 in creating a lawyer/client case management platform, including an AI chatbot, secure video chat and messaging, billing and more.</div>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
@@ -84,7 +84,7 @@ and more, using research and user data, that met the user and business needs and
                     <div>
                       <div className="font-semibold text-gray-900">2009 - 2014</div>
                       <div className="text-gray-600">Lead UX designer/PM, Websense</div>
-                      <div className="text-sm text-gray-500">Led UX team transi?on into agile development framework & build UX research ops to include 400+ par?cipants, while being PM and designer
+                      <div className="text-sm text-gray-500">Led UX team transition into agile development framework & build UX research ops to include 400+ par?cipants, while being PM and designer
 for 9 scrum teams (in China) simultaneously across 3 network security products.</div>
                     </div>
                   </div>
