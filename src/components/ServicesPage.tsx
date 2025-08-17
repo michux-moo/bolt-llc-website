@@ -63,7 +63,7 @@ export const ServicesPage: React.FC = () => {
           </div>
 
           <div className="text-center mt-12">
-            <ContactButton>
+            <ContactButton className="bg-secondary-500 text-white hover:bg-secondary-600 px-10 py-5 text-xl font-semibold shadow-2xl">
               Get started today
             </ContactButton>
           </div>
