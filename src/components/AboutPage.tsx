@@ -22,7 +22,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* Experience & Perspective Section */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
+      <section className="py-20 bg-gradient-to-br from-gray-200 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience & perspective</h2>
