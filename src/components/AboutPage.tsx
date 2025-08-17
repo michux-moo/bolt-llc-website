@@ -58,7 +58,7 @@ export const AboutPage: React.FC = () => {
                 <div className="space-y-6">
                   <div className="flex items-center space-x-3">
                     <Target className="w-6 h-6 text-primary-500" />
-                    <span className="font-semibold text-gray-900">Strategic Product Thinking</span>
+                    <span className="font-semibold text-gray-900">Strategic Design Thinking</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <Users className="w-6 h-6 text-teal-500" />
