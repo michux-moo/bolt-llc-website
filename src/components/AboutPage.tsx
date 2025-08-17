@@ -220,7 +220,7 @@ export const AboutPage: React.FC = () => {
               </div>
               
               <div className="text-center">
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-2xl shadow-lg mb-4 border border-secondary-500/20">
+                <div className="bg-dark-700/80 backdrop-blur-sm p-6 rounded-2xl shadow-lg mb-4 border border-secondary-500/20">
                   <Code className="w-12 h-12 text-teal-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Agentic AI prototyping</h3>
@@ -230,7 +230,7 @@ export const AboutPage: React.FC = () => {
               </div>
               
               <div className="text-center">
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-2xl shadow-lg mb-4 border border-secondary-500/20">
+                <div className="bg-dark-700/80 backdrop-blur-sm p-6 rounded-2xl shadow-lg mb-4 border border-secondary-500/20">
                   <Rocket className="w-12 h-12 text-primary-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Future-ready design</h3>
