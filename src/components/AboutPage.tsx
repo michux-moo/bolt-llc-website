@@ -203,7 +203,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* AI & Innovation Section */}
-      <section className="py-20 bg-gradient-to-br from-secondary-800/30 to-teal-800/30">
+      <section className="py-20 bg-dark-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-white mb-12 text-center">Using and building with AI</h2>
