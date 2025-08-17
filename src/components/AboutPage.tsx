@@ -214,7 +214,7 @@ export const AboutPage: React.FC = () => {
                       </div>
                     </div>
                   </div>
-                  <div>
+                  <div className="bg-primary-100 px-3 py-1 rounded-full">
                     <span className="text-primary-600 font-bold text-sm">2021</span>
                   </div>
                 </div>
