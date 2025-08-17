@@ -22,10 +22,10 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* Experience & Perspective Section */}
-      <section className="py-20 bg-dark-800">
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-white mb-12 text-center">Experience & perspective</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience & perspective</h2>
             
             <div className="space-y-12">
               {/* First paragraph with illustration */}
@@ -33,7 +33,7 @@ export const AboutPage: React.FC = () => {
                 <div className="flex-shrink-0 w-24 h-24 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-lg flex items-center justify-center">
                   <Target className="w-12 h-12 text-white" />
                 </div>
-                <p className="text-lg text-gray-300 leading-relaxed flex-1">
+                <p className="text-lg text-gray-600 leading-relaxed flex-1">
                   With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale.
                 </p>
               </div>
@@ -43,7 +43,7 @@ export const AboutPage: React.FC = () => {
                 <div className="flex-shrink-0 w-24 h-24 bg-gradient-to-br from-secondary-500 to-teal-500 rounded-lg flex items-center justify-center">
                   <Users className="w-12 h-12 text-white" />
                 </div>
-                <p className="text-lg text-gray-300 leading-relaxed flex-1">
+                <p className="text-lg text-gray-600 leading-relaxed flex-1">
                   From my experience working in diverse industries and company cultures has led me to the perspective that a customer's experience encompasses every touchpoint with the brand, marketing, sales, product, etc. I've learned that building cross-functional partnerships and collaboration, bringing diverse perspectives together and a culture of user-first thinking creates the best outcomes for our users & business.
                 </p>
               </div>
@@ -97,102 +97,102 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* Past Talks Section */}
-      <section className="py-20 bg-dark-800">
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-white mb-12 text-center">Past talks</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Past talks</h2>
             
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl border border-secondary-500/20 hover:border-secondary-400/40 transition-all duration-300">
+              <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-start space-x-4 flex-1">
-                    <Calendar className="w-6 h-6 text-secondary-400 flex-shrink-0 mt-1" />
+                    <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
                     <div className="flex-1">
-                      <h3 className="text-xl font-bold text-white mb-2">SDXD May Meetup: AI Design Tools Lightning Talks</h3>
-                      <p className="text-gray-300 mb-3">"Lessons learned from AI prototyping at work"</p>
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">SDXD May Meetup: AI Design Tools Lightning Talks</h3>
+                      <p className="text-gray-600 mb-3">"Lessons learned from AI prototyping at work"</p>
                       <div className="flex items-center space-x-4">
-                        <div className="flex items-center text-sm text-gray-400">
+                        <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
                           San Diego, CA
                         </div>
-                        <a href="https://youtu.be/XqZeNlW0MXo" className="flex items-center text-secondary-400 hover:text-secondary-300 text-sm font-medium transition-colors">
+                        <a href="https://youtu.be/XqZeNlW0MXo" className="flex items-center text-secondary-500 hover:text-secondary-600 text-sm font-medium transition-colors">
                           <Play className="w-4 h-4 mr-1" />
                           Watch Video
                         </a>
                       </div>
                     </div>
                   </div>
-                  <div className="bg-primary-500/20 px-3 py-1 rounded-full">
-                    <span className="text-primary-300 font-bold text-sm">2025</span>
+                  <div className="bg-primary-100 px-3 py-1 rounded-full">
+                    <span className="text-primary-600 font-bold text-sm">2025</span>
                   </div>
                 </div>
               </div>
               
-              <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl border border-secondary-500/20 hover:border-secondary-400/40 transition-all duration-300">
+              <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-start space-x-4 flex-1">
-                    <Calendar className="w-6 h-6 text-secondary-400 flex-shrink-0 mt-1" />
+                    <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
                     <div className="flex-1">
-                      <h3 className="text-xl font-bold text-white mb-2">Flow Customer Group Best Practices</h3>
-                      <p className="text-gray-300 mb-3">"Data-Driven Product Reviews"</p>
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">Flow Customer Group Best Practices</h3>
+                      <p className="text-gray-600 mb-3">"Data-Driven Product Reviews"</p>
                       <div className="flex items-center space-x-4">
-                        <div className="flex items-center text-sm text-gray-400">
+                        <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
                           Virtual Event
                         </div>
-                        <span className="text-sm text-gray-500">Video unavailable</span>
+                        <span className="text-sm text-gray-400">Video unavailable</span>
                       </div>
                     </div>
                   </div>
-                  <div className="bg-primary-500/20 px-3 py-1 rounded-full">
-                    <span className="text-primary-300 font-bold text-sm">2023</span>
+                  <div className="bg-primary-100 px-3 py-1 rounded-full">
+                    <span className="text-primary-600 font-bold text-sm">2023</span>
                   </div>
                 </div>
               </div>
 
-              <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl border border-secondary-500/20 hover:border-secondary-400/40 transition-all duration-300">
+              <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-start space-x-4 flex-1">
-                    <Calendar className="w-6 h-6 text-secondary-400 flex-shrink-0 mt-1" />
+                    <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
                     <div className="flex-1">
-                      <h3 className="text-xl font-bold text-white mb-2">Pluralsight Navigate</h3>
-                      <p className="text-gray-300 mb-3">"Pluralsight Flow Keynote, Leveraging DORA metrics to improve developer lives and business outcomes"</p>
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">Pluralsight Navigate</h3>
+                      <p className="text-gray-600 mb-3">"Pluralsight Flow Keynote, Leveraging DORA metrics to improve developer lives and business outcomes"</p>
                       <div className="flex items-center space-x-4">
-                        <div className="flex items-center text-sm text-gray-400">
+                        <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
                           Austin, TX
                         </div>
-                        <a href="https://www.youtube.com/watch?v=2CWbZi8Unwc&list=PLif6_xhXJh4Qvh2DU8DzzEN9crUW2RbNw&index=9&t=2255s" className="flex items-center text-secondary-400 hover:text-secondary-300 text-sm font-medium transition-colors">
+                        <a href="https://www.youtube.com/watch?v=2CWbZi8Unwc&list=PLif6_xhXJh4Qvh2DU8DzzEN9crUW2RbNw&index=9&t=2255s" className="flex items-center text-secondary-500 hover:text-secondary-600 text-sm font-medium transition-colors">
                           <Play className="w-4 h-4 mr-1" />
                           Watch Video
                         </a>
                       </div>
                     </div>
                   </div>
-                  <div className="bg-primary-500/20 px-3 py-1 rounded-full">
-                    <span className="text-primary-300 font-bold text-sm">2022</span>
+                  <div className="bg-primary-100 px-3 py-1 rounded-full">
+                    <span className="text-primary-600 font-bold text-sm">2022</span>
                   </div>
                 </div>
               </div>
               
-              <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl border border-secondary-500/20 hover:border-secondary-400/40 transition-all duration-300">
+              <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-start space-x-4 flex-1">
-                    <Calendar className="w-6 h-6 text-secondary-400 flex-shrink-0 mt-1" />
+                    <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
                     <div className="flex-1">
-                      <h3 className="text-xl font-bold text-white mb-2">Global Vista UX Best Practices Summit</h3>
-                      <p className="text-gray-300 mb-3">"Transforming to a user-centric organization"</p>
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">Global Vista UX Best Practices Summit</h3>
+                      <p className="text-gray-600 mb-3">"Transforming to a user-centric organization"</p>
                       <div className="flex items-center space-x-4">
-                        <div className="flex items-center text-sm text-gray-400">
+                        <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
                           Austin, TX
                         </div>
-                        <span className="text-sm text-gray-500">Video unavailable</span>
+                        <span className="text-sm text-gray-400">Video unavailable</span>
                       </div>
                     </div>
                   </div>
-                  <div className="bg-primary-500/20 px-3 py-1 rounded-full">
-                    <span className="text-primary-300 font-bold text-sm">2022</span>
+                  <div className="bg-primary-100 px-3 py-1 rounded-full">
+                    <span className="text-primary-600 font-bold text-sm">2022</span>
                   </div>
                 </div>
               </div>
@@ -265,10 +265,10 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* Career Path Section - Horizontal Timeline */}
-      <section className="py-20 bg-dark-900">
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-white mb-16 text-center">Career Path</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-16 text-center">Career Path</h2>
             
             {/* Desktop Horizontal Timeline */}
             <div className="hidden lg:block">
@@ -280,46 +280,46 @@ export const AboutPage: React.FC = () => {
                   {/* Timeline Items */}
                   <div className="relative flex flex-col items-center">
                     <div className="bg-primary-500 w-4 h-4 rounded-full border-4 border-dark-900 z-10 mb-4"></div>
-                    <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-primary-500/20 w-80 text-center">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center">
                       <div className="font-bold text-primary-300 mb-2">2024 - Present</div>
-                      <div className="text-white font-semibold mb-2">Independent Consultant</div>
-                      <div className="text-sm text-gray-300">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
+                      <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
                     </div>
                   </div>
 
                   <div className="relative flex flex-col items-center">
-                    <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-secondary-500/20 w-80 text-center mb-4">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center mb-4">
                       <div className="font-bold text-secondary-300 mb-2">2019 - 2024</div>
-                      <div className="text-white font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
-                      <div className="text-sm text-gray-300">Led design team, transformed to product-led, designed product vision, scaled company operations.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
+                      <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision, scaled company operations.</div>
                     </div>
-                    <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-dark-900 z-10"></div>
+                    <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-10"></div>
                   </div>
 
                   <div className="relative flex flex-col items-center">
-                    <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-dark-900 z-10 mb-4"></div>
-                    <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-teal-500/20 w-80 text-center">
+                    <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-gray-50 z-10 mb-4"></div>
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center">
                       <div className="font-bold text-teal-300 mb-2">2017 - 2019</div>
-                      <div className="text-white font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
-                      <div className="text-sm text-gray-300">Designed complex data-driven workflows for hospital patient monitoring systems.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
+                      <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital patient monitoring systems.</div>
                     </div>
                   </div>
 
                   <div className="relative flex flex-col items-center">
-                    <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-accent-500/20 w-80 text-center mb-4">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center mb-4">
                       <div className="font-bold text-accent-300 mb-2">2015 - 2017</div>
-                      <div className="text-white font-semibold mb-2">Design Manager, Neatly</div>
-                      <div className="text-sm text-gray-300">Led design team of 4 for lawyer/client case management platform with AI chatbot.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
+                      <div className="text-sm text-gray-600">Led design team of 4 for lawyer/client case management platform with AI chatbot.</div>
                     </div>
-                    <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-dark-900 z-10"></div>
+                    <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-gray-50 z-10"></div>
                   </div>
 
                   <div className="relative flex flex-col items-center">
-                    <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-dark-900 z-10 mb-4"></div>
-                    <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-primary-400/20 w-80 text-center">
+                    <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-10 mb-4"></div>
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center">
                       <div className="font-bold text-primary-200 mb-2">2009 - 2014</div>
-                      <div className="text-white font-semibold mb-2">Lead UX Designer/PM, Websense</div>
-                      <div className="text-sm text-gray-300">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
+                      <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
                     </div>
                   </div>
                 </div>
@@ -331,49 +331,49 @@ export const AboutPage: React.FC = () => {
               <div className="relative pl-8">
                 <div className="absolute left-0 top-0 w-4 h-4 bg-primary-500 rounded-full"></div>
                 <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-primary-500 to-secondary-500"></div>
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-primary-500/20">
+                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
                   <div className="font-bold text-primary-300 mb-2">2024 - Present</div>
-                  <div className="text-white font-semibold mb-2">Independent Consultant</div>
-                  <div className="text-sm text-gray-300">Strategic design consulting, product leadership, and AI explorer.</div>
+                  <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
+                  <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer.</div>
                 </div>
               </div>
 
               <div className="relative pl-8">
                 <div className="absolute left-0 top-0 w-4 h-4 bg-secondary-500 rounded-full"></div>
                 <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-secondary-500 to-teal-500"></div>
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-secondary-500/20">
+                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
                   <div className="font-bold text-secondary-300 mb-2">2019 - 2024</div>
-                  <div className="text-white font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
-                  <div className="text-sm text-gray-300">Led design team, transformed to product-led, designed product vision.</div>
+                  <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
+                  <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision.</div>
                 </div>
               </div>
 
               <div className="relative pl-8">
                 <div className="absolute left-0 top-0 w-4 h-4 bg-teal-500 rounded-full"></div>
                 <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-teal-500 to-accent-500"></div>
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-teal-500/20">
+                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
                   <div className="font-bold text-teal-300 mb-2">2017 - 2019</div>
-                  <div className="text-white font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
-                  <div className="text-sm text-gray-300">Designed complex data-driven workflows for hospital systems.</div>
+                  <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
+                  <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital systems.</div>
                 </div>
               </div>
 
               <div className="relative pl-8">
                 <div className="absolute left-0 top-0 w-4 h-4 bg-accent-500 rounded-full"></div>
                 <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-accent-500 to-primary-400"></div>
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-accent-500/20">
+                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
                   <div className="font-bold text-accent-300 mb-2">2015 - 2017</div>
-                  <div className="text-white font-semibold mb-2">Design Manager, Neatly</div>
-                  <div className="text-sm text-gray-300">Led design team for lawyer/client case management platform.</div>
+                  <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
+                  <div className="text-sm text-gray-600">Led design team for lawyer/client case management platform.</div>
                 </div>
               </div>
 
               <div className="relative pl-8">
                 <div className="absolute left-0 top-0 w-4 h-4 bg-primary-400 rounded-full"></div>
-                <div className="bg-dark-800/80 backdrop-blur-sm p-6 rounded-xl border border-primary-400/20">
+                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
                   <div className="font-bold text-primary-200 mb-2">2009 - 2014</div>
-                  <div className="text-white font-semibold mb-2">Lead UX Designer/PM, Websense</div>
-                  <div className="text-sm text-gray-300">Led UX team transition to agile, managed 9 scrum teams.</div>
+                  <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
+                  <div className="text-sm text-gray-600">Led UX team transition to agile, managed 9 scrum teams.</div>
                 </div>
               </div>
             </div>
