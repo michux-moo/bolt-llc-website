@@ -194,7 +194,7 @@ export const AboutPage: React.FC = () => {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">AI workflow integration</h3>
                 <p className="text-gray-600">
-                  Helping teams integrate AI tools into their daily workflows, from ideation to execution, maximizing productivity and innovation, while avoiding common pitfalls and risk.
+                  Helping teams integrate AI tools into their daily workflows, from ideation to execution, giving PMs and designers time back, while keeping them in control as the experts and avoiding common pitfalls and risk.
                 </p>
               </div>
               
@@ -204,7 +204,7 @@ export const AboutPage: React.FC = () => {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Agentic AI prototyping</h3>
                 <p className="text-gray-600">
-                  Specializing in agentic AI systems that can autonomously perform complex tasks, moving beyond simple chatbot interactions.
+                  Specializing in agentic AI prototyping for design iteration, communication, handoff, and building real applications. Sharing my lessons from using AI as a creator and as a designer on a team shipping products to customers.
                 </p>
               </div>
               
