@@ -103,7 +103,7 @@ export const AboutPage: React.FC = () => {
             <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Past talks</h2>
             
             <div className="grid md:grid-cols-2 gap-8">
-              <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
+              <div className="bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-start space-x-4 flex-1">
                     <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
@@ -128,7 +128,7 @@ export const AboutPage: React.FC = () => {
                 </div>
               </div>
               
-              <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
+              <div className="bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-start space-x-4 flex-1">
                     <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
