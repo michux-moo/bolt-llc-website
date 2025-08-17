@@ -69,21 +69,6 @@ export const ServicesPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto">
-            <h2 className="text-4xl font-bold text-white mb-6">Ready to transform your product vision?</h2>
-            <p className="text-xl text-primary-100 mb-8 leading-relaxed">
-              Let's discuss how strategic design and innovative thinking can drive your business forward.
-            </p>
-            <ContactButton className="bg-secondary-500 text-white hover:bg-secondary-600 px-10 py-5 text-xl font-semibold shadow-2xl">
-              Start the conversation
-            </ContactButton>
-          </div>
-        </div>
-      </section>
-
       {/* Footer */}
       <footer className="bg-dark-900 border-t border-primary-500/20 text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
