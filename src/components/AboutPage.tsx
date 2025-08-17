@@ -208,14 +208,14 @@ export const AboutPage: React.FC = () => {
                       <div className="flex items-center space-x-4">
                         <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
-                          Salt Lake City, UT
+                          Virtual Event
                         </div>
                         <span className="text-sm text-gray-400">Video unavailable</span>
                       </div>
                     </div>
                   </div>
                   <div className="bg-primary-100 px-3 py-1 rounded-full">
-                    <span className="text-primary-600 font-bold text-sm">2022</span>
+                    <span className="text-primary-600 font-bold text-sm">2021</span>
                   </div>
                 </div>
               </div>
