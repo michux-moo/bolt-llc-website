@@ -54,7 +54,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* My Approach Section */}
-      <section className="py-20 bg-primary-900/20">
+      <section className="py-20 bg-dark-800/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-white mb-12 text-center">My approach</h2>
@@ -68,7 +68,7 @@ export const AboutPage: React.FC = () => {
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
               </div> 
-              <div className="bg-dark-800/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-primary-500/20">
+              <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-primary-500/20">
                 <div className="space-y-6">
                   <div className="flex items-center space-x-3">
                     <Target className="w-6 h-6 text-primary-400" />
@@ -240,7 +240,7 @@ export const AboutPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-primary-500/20">
+            <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-secondary-500/20">
               <div className="flex items-start space-x-4">
                 <Lightbulb className="w-8 h-8 text-secondary-400 flex-shrink-0 mt-1" />
                 <div>
