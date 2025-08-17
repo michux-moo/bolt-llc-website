@@ -19,7 +19,7 @@ export const ContactButton: React.FC<ContactButtonProps> = ({
   const variantClasses = {
     primary: 'bg-primary-500 text-white px-8 py-4 rounded-lg text-lg hover:bg-primary-600 shadow-lg',
     secondary: 'bg-secondary-500 text-white px-8 py-4 rounded-lg text-lg hover:bg-secondary-600 shadow-lg',
-    footer: 'bg-primary-500 text-white px-6 py-3 rounded-lg hover:bg-primary-600 shadow-lg',
+    footer: 'bg-secondary-500 text-white px-6 py-3 rounded-lg hover:bg-primary-600 shadow-lg',
     dark: 'bg-secondary-500 text-white px-8 py-4 rounded-lg text-lg hover:bg-secondary-600 shadow-2xl'
   };
 
