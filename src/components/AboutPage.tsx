@@ -53,7 +53,7 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* My Approach Section */}
-      <section className="py-20 bg-gradient-to-br from-dark-900 to-primary-900/20">
+      <section className="py-20 bg-primary-900/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-white mb-12 text-center">My approach</h2>
