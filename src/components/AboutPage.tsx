@@ -234,6 +234,9 @@ export const AboutPage: React.FC = () => {
                     or helping teams understand how to work alongside AI tools, I bring practical expertise that bridges the gap between 
                     possibility and reality.
                   </p>
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    For example: This website was built entirely with Claude Code Sonnet 4.0, with Bolt and Claude Code CLI.
+                  </p>
                 </div>
               </div>
             </div>
