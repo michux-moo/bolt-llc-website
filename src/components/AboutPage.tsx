@@ -25,11 +25,14 @@ export const AboutPage: React.FC = () => {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience & Perspective</h2>
             
             <div className="text-center">
               <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
-                With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale.
+                With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale. 
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                From my experience working in diverse industries and company cultures has led me to the perspective that a customer’s experience encompasses every touchpoint with the brand, marke?ng, sales, product, etc. I’ve learned that building cross-functional partnerships and collabora?on, bringing diverse perspec?ves together and a culture of user-first thinking creates the best outcomes for our users & business. 
               </p>
             </div>
           </div>
@@ -45,32 +48,13 @@ export const AboutPage: React.FC = () => {
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <p className="text-lg text-gray-600 leading-relaxed">
-                  My approach combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
+                  My approach to create the best customer experience is collaborative in nature, gathering data and perspectives from across the business and users. It combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
                 </p>
                 <p className="text-lg text-gray-600 leading-relaxed">
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
               </div>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border border-primary-100">
-                <div className="space-y-6">
-                  <div className="flex items-center space-x-3">
-                    <Target className="w-6 h-6 text-primary-500" />
-                    <span className="font-semibold text-gray-900">Strategic Product Thinking</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <Users className="w-6 h-6 text-teal-500" />
-                    <span className="font-semibold text-gray-900">Team Leadership & Coaching</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <Zap className="w-6 h-6 text-accent-500" />
-                    <span className="font-semibold text-gray-900">AI Integration & Innovation</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <Briefcase className="w-6 h-6 text-secondary-500" />
-                    <span className="font-semibold text-gray-900">Hands-on Execution</span>
-                  </div>
-                </div>
-              </div>
+             
             </div>
           </div>
         </div>
