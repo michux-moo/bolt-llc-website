@@ -50,6 +50,8 @@ export const AboutPage: React.FC = () => {
                 <p className="text-lg text-gray-600 leading-relaxed">
                   My approach combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
                 </p>
+                <p>
+                </p>
                 <p className="text-lg text-gray-600 leading-relaxed">
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
