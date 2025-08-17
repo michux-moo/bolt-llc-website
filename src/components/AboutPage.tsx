@@ -35,10 +35,6 @@ export const AboutPage: React.FC = () => {
                 From my experience working in diverse industries and company cultures has led me to the perspective that a customer's experience encompasses every touchpoint with the brand, marke?ng, sales, product, etc. I've learned that building cross-functional partnerships and collabora?on, bringing diverse perspec?ves together and a culture of user-first thinking creates the best outcomes for our users & business. 
               </p>
             </div>
-              <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
-                From my experience working in diverse industries and company cultures has led me to the perspective that a customer’s experience encompasses every touchpoint with the brand, marke?ng, sales, product, etc. I’ve learned that building cross-functional partnerships and collabora?on, bringing diverse perspec?ves together and a culture of user-first thinking creates the best outcomes for our users & business. 
-              </p>
-            </div>
           </div>
         </div>
       </section>
