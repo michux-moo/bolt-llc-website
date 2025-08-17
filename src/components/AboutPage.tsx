@@ -13,9 +13,9 @@ export const AboutPage: React.FC = () => {
       <section className="py-20 bg-gradient-to-br from-primary-50 to-neutral-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl font-bold text-primary-900 mb-6">About Michelle</h1>
+            <h1 className="text-5xl font-bold text-primary-900 mb-6">Hi, I'm Michelle</h1>
             <p className="text-xl text-primary-700 leading-relaxed">
-              Transforming product visions into reality through strategic design, data-informed insights, and innovative thinking
+              Lead designer and product and design leader, transforming product visions into reality through strategic design, data-informed insights, and innovative thinking
             </p>
           </div>
         </div>
