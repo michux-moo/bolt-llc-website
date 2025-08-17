@@ -7,6 +7,7 @@ import { Navigation } from './components/Navigation';
 import { Hero } from './components/Hero';
 import { AboutPage } from './components/AboutPage';
 import { ServicesPage } from './components/ServicesPage';
+import { Footer } from './components/Footer';
 
 function App() {
   const [currentPage, setCurrentPage] = useState<'home' | 'about' | 'services'>('home');
@@ -196,60 +197,7 @@ function App() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-12">
-            <div>
-              <div className="flex items-center space-x-3 mb-6">
-                <a href="/" onClick={() => handleNavigation('home')}>
-                  <img 
-                    src="/MH_Logo_long.svg" 
-                    alt="MHeffron Product and Design Consulting" 
-                    className="h-8 brightness-0 invert hidden sm:block"
-                  />
-                  <img 
-                    src="/MH_Logo_short.svg" 
-                    alt="MHeffron Product and Design Consulting" 
-                    className="h-8 brightness-0 invert sm:hidden"
-                  />
-                </a>
-              </div>
-              <p className="text-gray-400 leading-relaxed">
-                Transforming product visions into reality through strategic design, coaching, and proven methodologies.
-              </p>
-            </div>
-            
-            <div>
-              <h3 className="text-lg font-semibold mb-6">Quick links</h3>
-              <div className="space-y-3">
-                <button onClick={() => handleNavigation('about')} className="text-gray-400 hover:text-white transition-colors block text-left">About</button>
-                <button onClick={() => handleNavigation('services')} className="text-gray-400 hover:text-white transition-colors block text-left">Services</button>
-                <BlogLink variant="footer" className="block" />
-              </div>
-            </div>
-            
-            <div>
-              <h3 className="text-lg font-semibold mb-6">Get in touch</h3>
-              <div className="space-y-4">
-                <a href="mailto:michelleheffronllc@gmail.com" className="text-gray-400 hover:text-white transition-colors flex items-center">
-                  <Mail className="w-5 h-5 mr-3" />
-                  michelleheffronllc@gmail.com
-                </a>
-                <LinkedInLink variant="footer" className="block" />
-                <div className="pt-4">
-                  <ContactButton variant="footer" />
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div className="border-t border-gray-800 mt-12 pt-8 text-center">
-            <p className="text-gray-400">
-              © 2025 MHeffron Product and Design Consulting. All rights reserved. | Building exceptional products, one strategy at a time.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <Footer variant="dark" />
     </div>
   );
 }

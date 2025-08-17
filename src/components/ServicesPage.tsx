@@ -4,6 +4,7 @@ import { ContactButton } from './ContactButton';
 import { BlogLink } from './BlogLink';
 import { LinkedInLink } from './LinkedInLink';
 import { Navigation } from './Navigation';
+import { Footer } from './Footer';
 
 export const ServicesPage: React.FC = () => {
   const services = [
@@ -70,55 +71,7 @@ export const ServicesPage: React.FC = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-dark-900 border-t border-primary-500/20 text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-12">
-            <div>
-              <div className="flex items-center space-x-3 mb-6">
-                <a href="/">
-                  <img 
-                    src="/MH_Logo_long.svg" 
-                    alt="MHeffron Product and Design Consulting" 
-                    className="h-8 brightness-0 invert"
-                  />
-                </a>
-              </div>
-              <p className="text-gray-300 leading-relaxed">
-                Transforming product visions into reality through strategic design, coaching, and proven methodologies.
-              </p>
-            </div>
-            
-            <div>
-              <h3 className="text-lg font-semibold mb-6">Quick links</h3>
-              <div className="space-y-3">
-                <a href="/about" className="text-gray-300 hover:text-secondary-400 transition-colors block">About</a>
-                <a href="/services" className="text-gray-300 hover:text-secondary-400 transition-colors block">Services</a>
-                <BlogLink variant="footer" className="block" />
-              </div>
-            </div>
-            
-            <div>
-              <h3 className="text-lg font-semibold mb-6">Get in touch</h3>
-              <div className="space-y-4">
-                <a href="mailto:michelleheffronllc@gmail.com" className="text-gray-300 hover:text-secondary-400 transition-colors flex items-center">
-                  <span className="w-5 h-5 mr-3">✉</span>
-                  michelleheffronllc@gmail.com
-                </a>
-                <LinkedInLink variant="footer" className="block" />
-                <div className="pt-4">
-                  <ContactButton variant="footer" />
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div className="border-t border-primary-500/20 mt-12 pt-8 text-center">
-            <p className="text-gray-300">
-              © 2025 MHeffron Product and Design Consulting. All rights reserved. | Building exceptional products, one strategy at a time.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <Footer variant="dark" />
     </div>
   );
 };

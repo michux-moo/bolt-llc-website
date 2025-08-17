@@ -2,6 +2,7 @@ import React from 'react';
 import { Target, Users, Zap, Briefcase, Code, Lightbulb, Rocket, Calendar, MapPin, Play, Heart } from 'lucide-react';
 import { ContactButton } from './ContactButton';
 import { Navigation } from './Navigation';
+import { Footer } from './Footer';
 
 export const AboutPage: React.FC = () => {
   return (
@@ -395,6 +396,9 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Footer */}
+      <Footer variant="dark" />
     </div>
   );
 };
