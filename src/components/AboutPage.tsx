@@ -235,7 +235,7 @@ export const AboutPage: React.FC = () => {
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Future-ready design</h3>
                 <p className="text-gray-300">
-                  Creating products and experiences that anticipate tomorrow's technologies while solving today's problems effectively. Please, don't just shoehorn in another chatbot. AI is a technology, use it where it makes sense to solve real problems in ways we couldn't before.
+                  Creating products and experiences that anticipate tomorrow's technologies while solving today's problems in ways we couldn't before. It's a technology, not another chatbot.
                 </p>
               </div>
             </div>
