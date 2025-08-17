@@ -27,85 +27,10 @@ export const AboutPage: React.FC = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Experience</h2>
             
-            <div className="grid md:grid-cols-2 gap-12 items-start">
-              <div>
-                <p className="text-lg text-gray-600 leading-relaxed">
-                  With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale.
-                </p>
-              </div>
-              
-              {/* Mini Timeline */}
-              <div className="bg-gradient-to-br from-gray-50 to-neutral-50 p-8 rounded-2xl">
-                <h3 className="text-xl font-bold text-gray-900 mb-6">Career Path</h3>
-                <div className="space-y-6">
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2024 - Present</div>
-                      <div className="text-gray-600">Independent Consultant</div>
-                      <div className="text-sm text-gray-500">Strategic design consulting, product leadership, and AI explorer. I've worked primarily with AI startups. I'm currently also working with a large healthcare company to spin up a new, modern project.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2019 - 2024</div>
-                      <div className="text-gray-600">Head of Product & Design, Pluralsight Flow</div>
-                      <div className="text-sm text-gray-500">Designed key experiences to support enterprise growth, then grew and led the design team and design culture, transformed the company to product-led, designed and executed toward the product vision, helped the company scale, then took on leading product, research, design, and ops.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2017 - 2019</div>
-                      <div className="text-gray-600">Staff UX Designer, Qualcomm Life</div>
-                      <div className="text-sm text-gray-500">Researched and designed highly complex, data-driven workflows to admin bedside patient monitors for hospitals. These complied with complex technical constraints & patient health risk assessments.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2015 - 2017</div>
-                      <div className="text-gray-600">Design Manager & Founding UX Designer, Neatly (pre-seed startup)</div>
-                      <div className="text-sm text-gray-500">Led a design team of 4 in creating a lawyer/client case management platform, including an AI chatbot, secure video chat and messaging, billing and more.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2014 - 2015</div>
-                      <div className="text-gray-600">UX Architect, Piksel (client: AT&T Uverse.com)</div>
-                      <div className="text-sm text-gray-500">Collaborate closely with client’s product team to design best-in-class experiences for search and browse, live events, product/player pages,
-and more, using research and user data, that met the user and business needs and the client’s budget.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2009 - 2014</div>
-                      <div className="text-gray-600">Lead UX designer/PM, Websense</div>
-                      <div className="text-sm text-gray-500">Led UX team transition into agile development framework & build UX research ops to include 400+ par?cipants, while being PM and designer
-for 9 scrum teams (in China) simultaneously across 3 network security products.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">2010</div>
-                      <div className="text-gray-600">Cognitive science, Human Computer Interaction, UC San Diego</div>
-                      <div className="text-sm text-gray-500">As part of gaining my degree, I worked in labs doing research on learning modalities in preschool and college-aged students, using interactive games, eye tracking, and on site observations. Also, I designed websites, researched and prototyped a mini-fridge, and spent hours researching, analyzing and then translating that research into products that solved real problems, within real-world constraints.</div>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-4">
-                    <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
-                    <div>
-                      <div className="font-semibold text-gray-900">Key Achievement</div>
-                      <div className="text-gray-600">15+ Years Experience</div>
-                      <div className="text-sm text-gray-500">Startups to enterprises across B2B & B2C</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div className="text-center">
+              <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                With over 15 years of experience in product, design, strategy and leadership, I've helped B2B and B2C companies, ranging from startups and scale ups to enterprises, create products that users love and businesses can scale.
+              </p>
             </div>
           </div>
         </div>
@@ -292,6 +217,86 @@ for 9 scrum teams (in China) simultaneously across 3 network security products.<
                     or helping teams understand how to work alongside AI tools, I bring practical expertise that bridges the gap between 
                     possibility and reality.
                   </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Career Path Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Career Path</h2>
+            
+            <div className="bg-white p-8 rounded-2xl shadow-lg">
+              <div className="space-y-6">
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2024 - Present</div>
+                    <div className="text-gray-600">Independent Consultant</div>
+                    <div className="text-sm text-gray-500">Strategic design consulting, product leadership, and AI explorer. I've worked primarily with AI startups. I'm currently also working with a large healthcare company to spin up a new, modern project.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2019 - 2024</div>
+                    <div className="text-gray-600">Head of Product & Design, Pluralsight Flow</div>
+                    <div className="text-sm text-gray-500">Designed key experiences to support enterprise growth, then grew and led the design team and design culture, transformed the company to product-led, designed and executed toward the product vision, helped the company scale, then took on leading product, research, design, and ops.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2017 - 2019</div>
+                    <div className="text-gray-600">Staff UX Designer, Qualcomm Life</div>
+                    <div className="text-sm text-gray-500">Researched and designed highly complex, data-driven workflows to admin bedside patient monitors for hospitals. These complied with complex technical constraints & patient health risk assessments.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2015 - 2017</div>
+                    <div className="text-gray-600">Design Manager & Founding UX Designer, Neatly (pre-seed startup)</div>
+                    <div className="text-sm text-gray-500">Led a design team of 4 in creating a lawyer/client case management platform, including an AI chatbot, secure video chat and messaging, billing and more.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2014 - 2015</div>
+                    <div className="text-gray-600">UX Architect, Piksel (client: AT&T Uverse.com)</div>
+                    <div className="text-sm text-gray-500">Collaborate closely with client's product team to design best-in-class experiences for search and browse, live events, product/player pages,
+and more, using research and user data, that met the user and business needs and the client's budget.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2009 - 2014</div>
+                    <div className="text-gray-600">Lead UX designer/PM, Websense</div>
+                    <div className="text-sm text-gray-500">Led UX team transition into agile development framework & build UX research ops to include 400+ participants, while being PM and designer
+for 9 scrum teams (in China) simultaneously across 3 network security products.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">2010</div>
+                    <div className="text-gray-600">Cognitive science, Human Computer Interaction, UC San Diego</div>
+                    <div className="text-sm text-gray-500">As part of gaining my degree, I worked in labs doing research on learning modalities in preschool and college-aged students, using interactive games, eye tracking, and on site observations. Also, I designed websites, researched and prototyped a mini-fridge, and spent hours researching, analyzing and then translating that research into products that solved real problems, within real-world constraints.</div>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-4">
+                  <div className="w-3 h-3 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <div>
+                    <div className="font-semibold text-gray-900">Key Achievement</div>
+                    <div className="text-gray-600">15+ Years Experience</div>
+                    <div className="text-sm text-gray-500">Startups to enterprises across B2B & B2C</div>
+                  </div>
                 </div>
               </div>
             </div>
