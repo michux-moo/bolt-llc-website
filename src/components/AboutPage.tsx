@@ -240,11 +240,11 @@ export const AboutPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-dark-800/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-primary-500/20">
+            <div className="bg-dark-700/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-primary-500/20">
               <div className="flex items-start space-x-4">
                 <Lightbulb className="w-8 h-8 text-secondary-400 flex-shrink-0 mt-1" />
                 <div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Building the future, today</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">My experience building</h3>
                   <p className="text-lg text-gray-300 mb-4 leading-relaxed">
                     My experience with AI goes beyond theoretical knowledge. I actively build and prototype with cutting-edge AI technologies, 
                     understanding both their potential and limitations. This hands-on approach allows me to guide teams in making informed 
