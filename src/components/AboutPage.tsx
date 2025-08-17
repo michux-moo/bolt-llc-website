@@ -161,7 +161,7 @@ export const AboutPage: React.FC = () => {
                       <div className="flex items-center space-x-4">
                         <div className="flex items-center text-sm text-gray-500">
                           <MapPin className="w-4 h-4 mr-1" />
-                          Austin, TX
+                          Salt Lake City, UT
                         </div>
                         <a href="https://www.youtube.com/watch?v=2CWbZi8Unwc&list=PLif6_xhXJh4Qvh2DU8DzzEN9crUW2RbNw&index=9&t=2255s" className="flex items-center text-secondary-500 hover:text-secondary-600 text-sm font-medium transition-colors">
                           <Play className="w-4 h-4 mr-1" />
@@ -197,6 +197,29 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
               </div>
+
+              <div className="bg-gray-100 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-200">
+                <div className="flex items-start justify-between mb-4">
+                  <div className="flex items-start space-x-4 flex-1">
+                    <Calendar className="w-6 h-6 text-secondary-500 flex-shrink-0 mt-1" />
+                    <div className="flex-1">
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">Pluralsight Virtual Experience Summit</h3>
+                      <p className="text-gray-600 mb-3">"Pluralsight Flow Keynote, Leveraging DORA metrics to improve developer lives and business outcomes"</p>
+                      <div className="flex items-center space-x-4">
+                        <div className="flex items-center text-sm text-gray-500">
+                          <MapPin className="w-4 h-4 mr-1" />
+                          Salt Lake City, UT
+                        </div>
+                        <span className="text-sm text-gray-400">Video unavailable</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="bg-primary-100 px-3 py-1 rounded-full">
+                    <span className="text-primary-600 font-bold text-sm">2022</span>
+                  </div>
+                </div>
+              </div>
+              
             </div>
           </div>
         </div>
