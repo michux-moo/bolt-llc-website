@@ -47,7 +47,8 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
   };
 
   return (
-    <footer className={`${getBackgroundClasses()} py-16`}>
+    <footer className={`${getBackgroundClasses()} py-8
+    `}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-3 gap-12">
           <div>
@@ -112,7 +113,7 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
         
         <div className={`border-t ${getBorderClasses()} mt-12 pt-4 text-center`}>
           <p className={getTextClasses()}>
-            © 2025 MHeffron Product and Design Consulting. All rights reserved. | Building exceptional products, one strategy at a time.
+            © 2025 Michelle effron LLC. All rights reserved. | Building exceptional products, one strategy at a time.
           </p>
         </div>
       </div>
