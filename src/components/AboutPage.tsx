@@ -401,7 +401,7 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
 
-          {/* Timeline Item 7 - Above line (2010) */}
+                  {/* Timeline Item 7 - Above line (2010) - MOVED TO END */}
                   <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
                     {/* Card positioned above the line */}
                     <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
@@ -409,7 +409,7 @@ export const AboutPage: React.FC = () => {
                       <div className="text-gray-900 font-semibold mb-2">Cognitive science, Human Computer Interaction, UC San Diego</div>
                       <div className="text-sm text-gray-600">As part of gaining my degree, I worked in labs doing research on learning modalities, using interactive games, eye tracking, and on site observations. Also, I designed websites, researched and prototyped a mini-fridge, and did extensive research and design.</div>
                     </div>
-                    {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
+                    {/* Dot positioned exactly on the timeline line - FINAL dot where line terminates */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
                 </div>
@@ -434,7 +434,7 @@ export const AboutPage: React.FC = () => {
               `}</style>
               
               {/* Mobile timeline container with minimum width */}
-              <div className="relative min-w-[800px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+              <div className="relative min-w-[1120px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
                 {/* Timeline line for mobile */}
                 <div 
                   className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
@@ -489,9 +489,29 @@ export const AboutPage: React.FC = () => {
                   {/* Mobile Timeline Item 5 */}
                   <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
                     <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                      <div className="font-bold text-primary-400 mb-1">2014 - 2015</div>
+                      <div className="text-gray-900 font-semibold mb-1">UX Architect</div>
+                      <div className="text-gray-600">Piksel (AT&T)</div>
+                    </div>
+                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  </div>
+
+                  {/* Mobile Timeline Item 6 */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
                       <div className="font-bold text-primary-400 mb-1">2009 - 2014</div>
                       <div className="text-gray-900 font-semibold mb-1">Lead UX Designer/PM</div>
                       <div className="text-gray-600">Websense</div>
+                    </div>
+                  </div>
+
+                  {/* Mobile Timeline Item 7 - MOVED TO END */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                      <div className="font-bold text-primary-400 mb-1">2010</div>
+                      <div className="text-gray-900 font-semibold mb-1">Cognitive Science</div>
+                      <div className="text-gray-600">UC San Diego</div>
                     </div>
                     <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
