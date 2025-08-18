@@ -344,7 +344,7 @@ export const AboutPage: React.FC = () => {
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max w-[350px] h-[200px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max w-[350px] h-[220px] overflow-hidden">
                       <div className="font-bold text-secondary-600 mb-2">2019 - 2024</div>
                       <div className="text-gray-900 font-semibold mb-2">Head of Product & Design | Pluralsight Flow</div>
                       <div className="text-sm text-gray-600">Designed for enterprise growth, transformed to product-led, designed product vision, hired and led design team, scaled research, product and design ops.</div>
