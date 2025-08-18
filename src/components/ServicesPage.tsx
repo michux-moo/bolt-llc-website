@@ -11,7 +11,7 @@ export const ServicesPage: React.FC = () => {
     {
       icon: <User className="w-8 h-8" />,
       title: "Coaching & mentoring",
-      description: <p>I approach coaching and mentoring by learning an individual's goals and then leaning into their strengths and finding opportunities to improve aligned to those goals. We create a plan with small, actionable steps to improve, build confidence, reflect on, and learn. I'm here to help every step of the way. <br></br><br></br>
+      description: <p text-bold>I approach coaching and mentoring by learning an individual's goals and then leaning into their strengths and finding opportunities to improve aligned to those goals. We create a plan with small, actionable steps to improve, build confidence, reflect on, and learn. I'm here to help every step of the way. <br></br><br></br>
 I have successfully coached designers, PMs, program managers, and product and design managers to multiple promotions, through career pivots, and through very difficult situations. <br></br><br></br>From a skills standpoint, I have particular expertise in using data to inform decisions, create hypotheses and experiments, perform research, measuring outcomes effectively, and executive communication and presentation. </p>
     },
     {
