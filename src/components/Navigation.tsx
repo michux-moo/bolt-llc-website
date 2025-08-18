@@ -40,7 +40,7 @@ export const Navigation: React.FC<NavigationProps> = ({
     switch (variant) {
       case 'transparent':
         return isActive 
-          ? 'text-primary-400 hover:text-secondary-500' 
+          ? 'text-secondary-500 hover:text-secondary-500' 
           : 'text-gray-50 hover:text-secondary-500';
       case 'dark':
         return isActive 
