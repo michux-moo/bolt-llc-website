@@ -328,7 +328,7 @@ export const AboutPage: React.FC = () => {
                 {/* Timeline items with fixed 250px gaps between cards */}
                 <div className="flex w-full" style={{ gap: '250px' }}>
                   {/* Timeline Item 1 - Above line (2024-Present) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
                     {/* Card positioned above the line */}
                     <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-2">2024 - Present</div>
@@ -340,7 +340,7 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 2 - Below line (2019-2024) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
@@ -352,7 +352,7 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 3 - Above line (2017-2019) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
                     {/* Card positioned above the line */}
                     <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2017 - 2019</div>
@@ -364,7 +364,7 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 4 - Below line (2015-2017) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
@@ -376,7 +376,7 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 5 - Above line (2014-2015) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
                     {/* Card positioned above the line */}
                     <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2014 - 2015</div>
@@ -389,7 +389,7 @@ export const AboutPage: React.FC = () => {
 
                   
                   {/* Timeline Item 6 - Below line (2009-2014) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
                     {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
