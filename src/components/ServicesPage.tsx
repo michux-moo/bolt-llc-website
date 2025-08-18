@@ -17,7 +17,7 @@ I have successfully coached designers, PMs, program managers, and product and de
     {
       icon: <Target className="w-8 h-8" />,
       title: "Business strategy consulting",
-      description: "I have expertise in improving efficiencies through PDLC and SDLC imrpovements. I am a strong advocate of moving from a requirements and output-oriented business to outcome-oriented and user-centric. This starts from crafting a vision for tomorrow and a strategy to get there, the team being inspired by these, knowing how to make decisions aligned to them, and then empowering your teams to execute on solving real user problems today to move the needle for your business and delight users."
+      description: <p>I have expertise in improving efficiencies through PDLC and SDLC imrpovements. <br></br><br></br>I am a strong advocate of moving from a requirements and output-oriented business to outcome-oriented and user-centric. <br></br><br></br>This starts from crafting a vision for tomorrow and a strategy to get there, the team being inspired by these, knowing how to make decisions aligned to them, and then empowering your teams to execute on solving real user problems today to move the needle for your business and delight users.</p>
     },
     {
       icon: <Briefcase className="w-8 h-8" />,
