@@ -36,9 +36,9 @@ export const Navigation: React.FC<NavigationProps> = ({
       case 'transparent':
         return 'text-white/90 hover:text-white';
       case 'dark':
-        return 'text-gray-200 hover:text-secondary-400';
+        return 'text-gray-100 hover:text-white';
       default:
-        return 'text-gray-50 hover:text-white';
+        return 'text-gray-600 hover:text-secondary-500';
     }
   };
 
