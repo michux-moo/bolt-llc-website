@@ -321,7 +321,7 @@ export const AboutPage: React.FC = () => {
                   className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
                   style={{ 
                     left: '144px',
-                    right: '144px'
+                    right: '328px'
                   }}
                 ></div>
                 
