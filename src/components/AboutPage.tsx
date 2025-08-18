@@ -389,7 +389,6 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
                   
                   {/* Timeline Item 6 - Below line (2009-2014) */}
                   <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
