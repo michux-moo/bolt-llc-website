@@ -305,7 +305,6 @@ export const AboutPage: React.FC = () => {
               style={{ 
                 scrollbarWidth: 'none', /* Firefox */
                 msOverflowStyle: 'none', /* IE and Edge */
-                marginRight: '40px',
               }}
             >
               {/* Hide scrollbar for WebKit browsers */}
