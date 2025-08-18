@@ -524,7 +524,7 @@ export const AboutPage: React.FC = () => {
 
       {/* Footer */}
       <Footer variant="dark" />
-    </div>
+    </div>}
   );
 }
 }
