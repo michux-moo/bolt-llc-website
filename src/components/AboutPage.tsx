@@ -509,7 +509,8 @@ export const AboutPage: React.FC = () => {
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
       {/* Call to Action Section */}
       <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
