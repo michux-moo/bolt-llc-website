@@ -511,9 +511,9 @@ export const AboutPage: React.FC = () => {
         </div>
       </div>
     </section>
-
+ 
       {/* Call to Action Section */}
-      <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
+      {/* <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-4xl font-bold text-white mb-6">Ready to transform your product vision?</h2>
@@ -525,7 +525,7 @@ export const AboutPage: React.FC = () => {
             </ContactButton>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Footer */}
       <Footer variant="dark" />
