@@ -436,7 +436,7 @@ export const AboutPage: React.FC = () => {
               }}></style>
               
             {/* Mobile timeline container with minimum width */}
-            <div className="relative min-h-[400px] flex items-center w-full" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+            <div className="relative min-h-[400px] flex items-center w-full" style={{ marginLeft: '20px', marginRight: '20px' }}>
               {/* Timeline line for mobile */}
 
       
