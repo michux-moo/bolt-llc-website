@@ -92,7 +92,7 @@ export const Navigation: React.FC<NavigationProps> = ({
             <a href="/about" className={`${getLinkClasses()} transition-colors font-bold`}>About</a>
             <a href="/services" className={`${getLinkClasses()} transition-colors font-bold`}>Services</a>
             <BlogLink variant="nav" className={`${getLinkClasses()} font-bold`} />
-            <ContactButton className="px-4 py-2 text-sm" />
+            <ContactButton variant="secondary" />
           </div>
 
           {/* Mobile Menu Button */}
