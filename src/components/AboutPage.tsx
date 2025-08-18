@@ -393,7 +393,7 @@ export const AboutPage: React.FC = () => {
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max w-[300px] h-[200px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max w-[320px] h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-400 mb-2">2009 - 2014</div>
                       <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM | Websense</div>
                       <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, supported 9 scrum teams across 3 network security products as lead designer.</div>
