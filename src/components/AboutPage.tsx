@@ -375,13 +375,14 @@ export const AboutPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Timeline Item 5 - Above line (2009-2014) */}
+          {/* Timeline Item 5 - Above line (2014-2015) */}
                   <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
                     {/* Card positioned above the line */}
                     <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
-                      <div className="font-bold text-primary-400 mb-2">2009 - 2014</div>
-                      <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
-                      <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
+                      <div className="font-bold text-primary-400 mb-2">2014 - 2015</div>
+                      <div className="text-gray-900 font-semibold mb-2">UX Architect, Piksel (client: AT&T Uverse.com)</div>
+                      <div className="text-sm text-gray-600">Collaborate closely with client's product team to design best-in-class experiences for search and browse, live events, product/player pages, and more, using research and user data, that met the user and business needs and the client's budget.</div>
+                  </div></div>
                     </div>
                     {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
@@ -389,6 +390,37 @@ export const AboutPage: React.FC = () => {
                 </div>
               </div>
             </div>
+                  
+                  {/* Timeline Item 6 - Below line (2009-2014) */}
+                  <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                    {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
+                    <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    {/* Card positioned below the line */}
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8">
+                      <div className="font-bold text-primary-400 mb-2">2009 - 2014</div>
+                      <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
+                      <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          {/* Timeline Item 7 - Above line (2010) */}
+                  <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                    {/* Card positioned above the line */}
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
+                      <div className="font-bold text-primary-400 mb-2">2010</div>
+                      <div className="text-gray-900 font-semibold mb-2">Cognitive science, Human Computer Interaction, UC San Diego</div>
+                      <div className="text-sm text-gray-600">As part of gaining my degree, I worked in labs doing research on learning modalities, using interactive games, eye tracking, and on site observations. Also, I designed websites, researched and prototyped a mini-fridge, and did extensive research and design.</div>
+                    </div>
+                    {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
+                    <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          
           </div>
 
           {/* Mobile Horizontal Timeline with Hidden Scrollbar */}
