@@ -400,8 +400,10 @@ export const AboutPage: React.FC = () => {
                     </div>
                   </div>
                 </div>
-                  {/* Timeline Item 7 - Above line (2010) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
+              </div>
+            </div>
+          </div>
+
           {/* Mobile Horizontal Timeline with Hidden Scrollbar */}
           <div className="lg:hidden">
             {/* Mobile horizontal scrolling container */}
@@ -412,100 +414,102 @@ export const AboutPage: React.FC = () => {
                 msOverflowStyle: 'none', /* IE and Edge */
               }}
             >
-              {/* Hide scrollbar for WebKit browsers */}
-              <style jsx>{`
-                .scrollbar-hide::-webkit-scrollbar {
-                  display: none;
-                }
-              `}</style>
+              {/* Custom CSS for hiding scrollbar */}
+              <style dangerouslySetInnerHTML={{
+                __html: `
+                  .scrollbar-hide::-webkit-scrollbar {
+                    display: none;
+                  }
+                `
+              }} />
               
-              {/* Mobile timeline container with minimum width */}
-              <div className="relative min-w-[2000px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
-                {/* Timeline line for mobile */}
-                <div 
-                  className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
-                  style={{ 
-                    left: '90px', /* Adjusted for mobile spacing */
-                    right: '90px'
-                  }}
-                ></div>
+            {/* Mobile timeline container with minimum width */}
+            <div className="relative min-w-[2000px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+              {/* Timeline line for mobile */}
+              <div 
+                className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
+                style={{ 
+                  left: '90px', /* Adjusted for mobile spacing */
+                  right: '90px'
+                }}
+              ></div>
                 
-                {/* Mobile timeline items with fixed 250px gaps */}
-                <div className="flex w-full" style={{ gap: '200px' }}>
-                  {/* Mobile Timeline Item 1 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-primary-600 mb-1">2024 - Present</div>
-                      <div className="text-gray-900 font-semibold mb-1">Independent Consultant</div>
-                      <div className="text-gray-600">Strategic design consulting</div>
-                    </div>
-                    <div className="bg-primary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+              {/* Mobile timeline items with fixed 250px gaps */}
+              <div className="flex w-full" style={{ gap: '200px' }}>
+                {/* Mobile Timeline Item 1 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-primary-600 mb-1">2024 - Present</div>
+                    <div className="text-gray-900 font-semibold mb-1">Independent Consultant</div>
+                    <div className="text-gray-600">Strategic design consulting</div>
                   </div>
+                  <div className="bg-primary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                </div>
 
-                  {/* Mobile Timeline Item 2 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-secondary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-secondary-600 mb-1">2019 - 2024</div>
-                      <div className="text-gray-900 font-semibold mb-1">Head of Product & Design</div>
-                      <div className="text-gray-600">Pluralsight Flow</div>
-                    </div>
+                {/* Mobile Timeline Item 2 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-secondary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-secondary-600 mb-1">2019 - 2024</div>
+                    <div className="text-gray-900 font-semibold mb-1">Head of Product & Design</div>
+                    <div className="text-gray-600">Pluralsight Flow</div>
                   </div>
+                </div>
 
-                  {/* Mobile Timeline Item 3 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-teal-600 mb-1">2017 - 2019</div>
-                      <div className="text-gray-900 font-semibold mb-1">Staff UX Designer</div>
-                      <div className="text-gray-600">Qualcomm Life</div>
-                    </div>
-                    <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                {/* Mobile Timeline Item 3 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-teal-600 mb-1">2017 - 2019</div>
+                    <div className="text-gray-900 font-semibold mb-1">Staff UX Designer</div>
+                    <div className="text-gray-600">Qualcomm Life</div>
                   </div>
+                  <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                </div>
 
-                  {/* Mobile Timeline Item 4 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-accent-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-accent-600 mb-1">2015 - 2017</div>
-                      <div className="text-gray-900 font-semibold mb-1">Design Manager</div>
-                      <div className="text-gray-600">Neatly</div>
-                    </div>
+                {/* Mobile Timeline Item 4 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-accent-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-accent-600 mb-1">2015 - 2017</div>
+                    <div className="text-gray-900 font-semibold mb-1">Design Manager</div>
+                    <div className="text-gray-600">Neatly</div>
                   </div>
+                </div>
 
-                  {/* Mobile Timeline Item 5 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-teal-600 mb-1">2014 - 2015</div>
-                      <div className="text-gray-900 font-semibold mb-1">UX Architect</div>
-                      <div className="text-gray-600">Piksel (AT&T)</div>
-                    </div>
-                    <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                {/* Mobile Timeline Item 5 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-teal-600 mb-1">2014 - 2015</div>
+                    <div className="text-gray-900 font-semibold mb-1">UX Architect</div>
+                    <div className="text-gray-600">Piksel (AT&T)</div>
                   </div>
+                  <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                </div>
 
-                  {/* Mobile Timeline Item 6 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-primary-400 mb-1">2009 - 2014</div>
-                      <div className="text-gray-900 font-semibold mb-1">Lead UX Designer/PM</div>
-                      <div className="text-gray-600">Websense</div>
-                    </div>
+                {/* Mobile Timeline Item 6 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-primary-400 mb-1">2009 - 2014</div>
+                    <div className="text-gray-900 font-semibold mb-1">Lead UX Designer/PM</div>
+                    <div className="text-gray-600">Websense</div>
                   </div>
+                </div>
 
-                  {/* Mobile Timeline Item 7 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
-                      <div className="font-bold text-primary-400 mb-1">2010</div>
-                      <div className="text-gray-900 font-semibold mb-1">Cognitive Science</div>
-                      <div className="text-gray-600">UC San Diego</div>
-                    </div>
-                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                {/* Mobile Timeline Item 7 */}
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                  <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
+                    <div className="font-bold text-primary-400 mb-1">2010</div>
+                    <div className="text-gray-900 font-semibold mb-1">Cognitive Science</div>
+                    <div className="text-gray-600">UC San Diego</div>
                   </div>
+                  <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                 </div>
               </div>
             </div>
           </div>
         </div>
+      </section>
 
       {/* Call to Action Section */}
       <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
