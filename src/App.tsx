@@ -68,7 +68,7 @@ function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gray-900">
       {/* Navigation */}
       <Navigation variant="transparent" className="fixed w-full top-0 z-50" />
 
