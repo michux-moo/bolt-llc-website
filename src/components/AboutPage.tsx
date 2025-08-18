@@ -447,7 +447,7 @@ export const AboutPage: React.FC = () => {
               ></div>
                 
               {/* Mobile timeline items with fixed 50px gaps */}
-              <div className="flex w-full" style={{ gap: '20px' }}>
+              <div className="flex w-full" style={{ gap: '10px' }}>
                 {/* Mobile Timeline Item 1 */}
                 <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
