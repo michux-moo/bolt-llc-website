@@ -100,11 +100,14 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
                 michelleheffronllc@gmail.com
               </a>
               <LinkedInLink variant={variant === 'light' ? 'nav' : 'footer'} className="block" />
+
+            </div>
+          </div>
+
               <div className="pt-4">
                 <ContactButton variant="footer" />
               </div>
-            </div>
-          </div>
+        
         </div>
         
         <div className={`border-t ${getBorderClasses()} mt-12 pt-4 text-center`}>
