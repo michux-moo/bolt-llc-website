@@ -387,8 +387,6 @@ export const AboutPage: React.FC = () => {
                     {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
-                </div>
-              </div>
                   
                   {/* Timeline Item 6 - Below line (2009-2014) */}
                   <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
@@ -402,8 +400,6 @@ export const AboutPage: React.FC = () => {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
 
           {/* Timeline Item 7 - Above line (2010) */}
                   <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
