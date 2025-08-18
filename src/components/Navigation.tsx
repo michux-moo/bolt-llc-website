@@ -48,7 +48,7 @@ export const Navigation: React.FC<NavigationProps> = ({
           : 'text-gray-100 hover:text-white';
       default:
         return isActive 
-          ? 'text-secondary-600 hover:text-secondary-700' 
+          ? 'text-teal-500 font-bold hover:text-secondary-700' 
           : 'text-gray-600 hover:text-secondary-500';
     }
   };
