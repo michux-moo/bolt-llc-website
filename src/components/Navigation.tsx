@@ -107,7 +107,7 @@ export const Navigation: React.FC<NavigationProps> = ({
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className={`md:hidden py-4 border-t ${getMobileBorderClasses()}`}>
+          <div className={`lg:hidden py-4 border-t ${getMobileBorderClasses()}`}>
             <div className="flex flex-col space-y-4">
               <a 
                 href="/about" 
