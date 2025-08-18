@@ -8,7 +8,7 @@ export const AboutPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-dark-900 text-white">
       {/* Navigation */}
-      <Navigation variant="dark" className="sticky top-0 z-50" />
+      <Navigation variant="transparent" className="sticky top-0 z-50" />
 
       {/* Hero Section */}
       <section className="py-20 bg-gradient-to-br from-primary-900 via-dark-800 to-secondary-900/20">
