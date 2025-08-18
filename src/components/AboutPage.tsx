@@ -354,7 +354,7 @@ export const AboutPage: React.FC = () => {
                   {/* Timeline Item 3 - Above line (2017-2019) */}
                   <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max w-[300px] h-[200px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max w-[320px] h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2017 - 2019</div>
                       <div className="text-gray-900 font-semibold mb-2">Staff UX Designer | Qualcomm Life</div>
                       <div className="text-sm text-gray-600">Researched and designed complex, highly technical data-driven workflows to admin hospital patient monitoring systems.</div>
