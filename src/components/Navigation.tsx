@@ -14,6 +14,9 @@ export const Navigation: React.FC<NavigationProps> = ({
 }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  // Get current pathname to determine active link
+  const currentPath = window.location.pathname;
+
   const getBaseClasses = () => {
     switch (variant) {
       case 'transparent':
@@ -31,14 +34,22 @@ export const Navigation: React.FC<NavigationProps> = ({
       : '';
   };
 
-  const getLinkClasses = () => {
+  const getLinkClasses = (path: string) => {
+    const isActive = currentPath === path;
+    
     switch (variant) {
       case 'transparent':
-        return 'text-gray-50 hover:text-secondary-500';
+        return isActive 
+          ? 'text-secondary-400 hover:text-secondary-300' 
+          : 'text-gray-50 hover:text-secondary-500';
       case 'dark':
-        return 'text-gray-100 hover:text-white';
+        return isActive 
+          ? 'text-secondary-400 hover:text-secondary-300' 
+          : 'text-gray-100 hover:text-white';
       default:
-        return 'text-gray-600 hover:text-secondary-500';
+        return isActive 
+          ? 'text-secondary-600 hover:text-secondary-700' 
+          : 'text-gray-600 hover:text-secondary-500';
     }
   };
 
@@ -89,9 +100,9 @@ export const Navigation: React.FC<NavigationProps> = ({
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-8 flex-shrink-0">
-            <a href="/about" className={`${getLinkClasses()} transition-colors font-bold`}>About</a>
-            <a href="/services" className={`${getLinkClasses()} transition-colors font-bold`}>Services</a>
-            <BlogLink variant="nav" className={`${getLinkClasses()} font-bold`} />
+            <a href="/about" className={`${getLinkClasses('/about')} transition-colors font-bold`}>About</a>
+            <a href="/services" className={`${getLinkClasses('/services')} transition-colors font-bold`}>Services</a>
+            <BlogLink variant="nav" className={`${getLinkClasses('/blog')} font-bold`} />
             <ContactButton variant="primary" />
           </div>
 
@@ -111,19 +122,19 @@ export const Navigation: React.FC<NavigationProps> = ({
             <div className="flex flex-col space-y-4">
               <a 
                 href="/about" 
-                className={`${getLinkClasses()} transition-colors`}
+                className={`${getLinkClasses('/about')} transition-colors`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 About
               </a>
               <a 
                 href="/services" 
-                className={`${getLinkClasses()} transition-colors`}
+                className={`${getLinkClasses('/services')} transition-colors`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Services
               </a>
-              <BlogLink variant="nav" className={getLinkClasses()} />
+              <BlogLink variant="nav" className={getLinkClasses('/blog')} />
               <ContactButton className="text-center" />
             </div>
           </div>
