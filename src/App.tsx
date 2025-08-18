@@ -63,8 +63,8 @@ function App() {
   ];
 
   const companies = [
-    { name: "Company One", description: "Leading technology company focused on innovative solutions" },
-    { name: "Company Two", description: "Global consulting firm specializing in digital transformation" }
+    { name: "SpecStory", description: "Designing new ways of working for folks using AI coding within their workflow, designing for AI in our product, and using AI to prototype as a team." },
+    { name: "BD", description: "Lead designer, helping this medTech company modernize their offerings." }
   ];
 
   return (
