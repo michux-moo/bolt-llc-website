@@ -61,10 +61,10 @@ export const AboutPage: React.FC = () => {
             
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div className="space-y-6">
-                <p className="text-lg text-gray-300 leading-relaxed">
+                <p className="text-lg text-gray-200 leading-relaxed">
                   My approach combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
                 </p>
-                <p className="text-lg text-gray-300 leading-relaxed">
+                <p className="text-lg text-gray-200 leading-relaxed">
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
               </div> 
@@ -237,7 +237,7 @@ export const AboutPage: React.FC = () => {
                   <Zap className="w-12 h-12 text-secondary-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">AI workflow integration</h3>
-                <p className="text-gray-300">
+                <p className="text-gray-200">
                   Helping teams integrate AI tools into their daily workflows, from ideation to execution, giving PMs and designers time back, while keeping them in control as the experts and avoiding common pitfalls and risk.
                 </p>
               </div>
@@ -247,7 +247,7 @@ export const AboutPage: React.FC = () => {
                   <Code className="w-12 h-12 text-teal-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Agentic AI prototyping</h3>
-                <p className="text-gray-300">
+                <p className="text-gray-200">
                   Specializing in agentic AI prototyping for design iteration, communication, handoff, and building real applications. Sharing my lessons from using AI as a creator and as a designer on a team shipping products to customers.
                 </p>
               </div>
@@ -257,7 +257,7 @@ export const AboutPage: React.FC = () => {
                   <Rocket className="w-12 h-12 text-primary-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Future-ready design</h3>
-                <p className="text-gray-300">
+                <p className="text-gray-200">
                   Creating products and experiences that anticipate tomorrow's technologies while solving today's problems in ways we couldn't before. It's a technology, not another chatbot.
                 </p>
               </div>
@@ -268,7 +268,7 @@ export const AboutPage: React.FC = () => {
                 <Lightbulb className="w-8 h-8 text-secondary-400 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-2xl font-bold text-white mb-4">My experience building</h3>
-                  <p className="text-lg text-gray-300 mb-4 leading-relaxed">
+                  <p className="text-lg text-gray-200 mb-4 leading-relaxed">
                     My experience with AI goes beyond theoretical knowledge. I actively build and prototype with cutting-edge AI technologies, 
                     understanding both their potential and limitations. This hands-on approach allows me to guide teams in making informed 
                     decisions about AI integration that deliver real business value.
