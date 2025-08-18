@@ -34,7 +34,7 @@ export const Navigation: React.FC<NavigationProps> = ({
   const getLinkClasses = () => {
     switch (variant) {
       case 'transparent':
-        return 'text-gray-50 hover:text-white';
+        return 'text-gray-50 hover:text-secondary-500';
       case 'dark':
         return 'text-gray-100 hover:text-white';
       default:
