@@ -526,3 +526,5 @@ export const AboutPage: React.FC = () => {
       <Footer variant="dark" />
     </div>
   );
+  )
+}
