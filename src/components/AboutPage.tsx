@@ -375,6 +375,17 @@ export const AboutPage: React.FC = () => {
                     </div>
                   </div>
 
+                  {/* Timeline Item 5 - Above line (2014-2015) */}
+                  <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                    {/* Card positioned above the line */}
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
+                      <div className="font-bold text-teal-600 mb-2">2014 - 2015</div>
+                      <div className="text-gray-900 font-semibold mb-2">UX Architect, Piksel (AT&T)</div>
+                      <div className="text-sm text-gray-600">Designed video streaming platform UX for AT&T's enterprise customers and content management systems.</div>
+                    </div>
+                    {/* Dot positioned exactly on the timeline line */}
+                    <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  </div>
 
                   
                   {/* Timeline Item 6 - Below line (2009-2014) */}
@@ -389,7 +400,7 @@ export const AboutPage: React.FC = () => {
                     </div>
                   </div>
                 </div>
-          
+                  {/* Timeline Item 7 - Above line (2010) */}
 
           {/* Mobile Horizontal Timeline with Hidden Scrollbar */}
           <div className="lg:hidden">
@@ -409,7 +420,7 @@ export const AboutPage: React.FC = () => {
               `}</style>
               
               {/* Mobile timeline container with minimum width */}
-              <div className="relative min-w-[1120px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+              <div className="relative min-w-[1280px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
                 {/* Timeline line for mobile */}
                 <div 
                   className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
@@ -464,14 +475,13 @@ export const AboutPage: React.FC = () => {
                   {/* Mobile Timeline Item 5 */}
                   <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
                     <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
-                      <div className="font-bold text-primary-400 mb-1">2014 - 2015</div>
+                      <div className="font-bold text-teal-600 mb-1">2014 - 2015</div>
                       <div className="text-gray-900 font-semibold mb-1">UX Architect</div>
                       <div className="text-gray-600">Piksel (AT&T)</div>
                     </div>
-                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
-
-                  {/* Mobile Timeline Item 6 */}
+                  {/* Mobile Timeline Item 5 */}
                   <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
                     <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
@@ -481,7 +491,7 @@ export const AboutPage: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Mobile Timeline Item 7 - MOVED TO END */}
+                  {/* Mobile Timeline Item 7 */}
                   <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
                     <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
                       <div className="font-bold text-primary-400 mb-1">2010</div>
