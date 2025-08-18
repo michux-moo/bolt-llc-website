@@ -421,7 +421,7 @@ export const AboutPage: React.FC = () => {
                     display: none;
                   }
                 `
-              }} />
+              }}></style>
               
             {/* Mobile timeline container with minimum width */}
             <div className="relative min-w-[2000px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
