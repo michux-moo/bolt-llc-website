@@ -305,6 +305,7 @@ export const AboutPage: React.FC = () => {
               style={{ 
                 scrollbarWidth: 'none', /* Firefox */
                 msOverflowStyle: 'none', /* IE and Edge */
+                margin-right: 40px;
               }}
             >
               {/* Hide scrollbar for WebKit browsers */}
@@ -424,6 +425,7 @@ export const AboutPage: React.FC = () => {
               style={{ 
                 scrollbarWidth: 'none', /* Firefox */
                 msOverflowStyle: 'none', /* IE and Edge */
+                margin-right: 40px;
               }}
             >
               {/* Custom CSS for hiding scrollbar */}
@@ -436,7 +438,7 @@ export const AboutPage: React.FC = () => {
               }}></style>
               
             {/* Mobile timeline container with minimum width */}
-            <div className="relative min-h-[400px] flex items-center w-full" style={{ marginLeft: '20px', marginRight: '20px' }}>
+            <div className="relative min-h-[400px] flex items-center w-full" style={{ marginLeft: '20px', paddingRight: '20px' }}>
               {/* Timeline line for mobile */}
 
       
