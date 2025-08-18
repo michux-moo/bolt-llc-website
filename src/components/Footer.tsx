@@ -66,7 +66,7 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
               </a>
             </div>
             <p className={`${getTextClasses()} leading-relaxed`}>
-              Transforming product visions into reality through strategic design, coaching, and proven methodologies.
+              Transforming product visions into reality through strategic design, coaching, and proven methods.
             </p>
           </div>
           
