@@ -69,8 +69,8 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
               Transforming product visions into reality through strategic design, coaching, and proven methods.
             </p>
           </div>
-          
-          <div>
+           
+          {/* <div>
             <h3 className={`text-lg font-semibold mb-6 ${variant === 'light' ? 'text-gray-900' : 'text-white'}`}>Quick links</h3>
             <div className="space-y-3">
               <button 
@@ -87,7 +87,7 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
               </button>
               <BlogLink variant={variant === 'light' ? 'nav' : 'footer'} className="block" />
             </div>
-          </div>
+          </div> */}
           
           <div>
             <h3 className={`text-lg font-semibold mb-6 ${variant === 'light' ? 'text-gray-900' : 'text-gray-50'}`}>Get in touch</h3>
