@@ -16,17 +16,17 @@ export const ServicesPage: React.FC = () => {
     {
       icon: <Target className="w-8 h-8" />,
       title: "Business strategy consulting",
-      description: "Work with businesses to create a vision for tomorrow and a path to get there, while executing on solving real user problems today to move the needle for your business and delight users."
+      description: "I have expertise in improving efficiencies through PDLC and SDLC imrpovements. I am a strong advocate of moving from a requirements and output-oriented business to outcome-oriented and user-centric. This starts from crafting a vision for tomorrow and a strategy to get there, the team being inspired by these, knowing how to make decisions aligned to them, and then empowering your teams to execute on solving real user problems today to move the needle for your business and delight users."
     },
     {
       icon: <Briefcase className="w-8 h-8" />,
       title: "Contract leadership",
-      description: "Provide immediate in-house support as a contract product or design lead, offering experienced leadership to support your team or execute critical projects with precision."
+      description: "With 15 years experience in PM/design hybrid roles, 6 of these in leadership positions, I can onboard quickly and provide immediate in-house support as a contract product or design lead or leader, able to support your team or project."
     },
     {
       icon: <Zap className="w-8 h-8" />,
       title: "AI integration & workflow",
-      description: "Help non-engineers begin using AI within their workflow and teams, especially agentic AI prototyping. Start tackling how to create and design with AI for the future, not just today's chatbot."
+      description: "I've crafted visions with AI, delivered products with ML and AI, and integrated AI in my design workflow as an individual and within a team. I've built products from zero-production with agentic AI coding, and have many lessons learned. Instead of asking your team to play with AI and then see how it goes, kick start using AI while avoiding some of the key pitfalls that lead to time sink, frustration, and risk. Help non-engineers begin using AI within their workflow and teams, especially agentic AI prototyping. Start tackling how to create and design with AI for the future, not just today's chatbot."
     }
   ];
 
