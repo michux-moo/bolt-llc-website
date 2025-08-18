@@ -315,22 +315,22 @@ export const AboutPage: React.FC = () => {
               `}</style>
               
               {/* Timeline container with minimum width to ensure horizontal scrolling */}
-              <div className="relative min-w-[2000px] min-h-[500px] flex items-center" style={{ marginLeft: '50px', paddingRight: '50px' }}>
+              <div className="relative min-w-[2500px] min-h-[500px] flex items-center" style={{ marginLeft: '50px', paddingRight: '50px' }}>
                 {/* Timeline line positioned to start at first dot and end at last dot */}
                 <div 
                   className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
                   style={{ 
-                    left: '140px',
-                    right: '140px'
+                    left: '144px',
+                    right: '144px'
                   }}
                 ></div>
                 
-                {/* Timeline items positioned with equal spacing across minimum width */}
-                <div className="flex justify-between w-full">
+                {/* Timeline items with fixed 250px gaps between cards */}
+                <div className="flex w-full" style={{ gap: '250px' }}>
                   {/* Timeline Item 1 - Above line (2024-Present) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-2">2024 - Present</div>
                       <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
                       <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
@@ -340,11 +340,11 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 2 - Below line (2019-2024) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-secondary-600 mb-2">2019 - 2024</div>
                       <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
                       <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision, scaled company operations.</div>
@@ -352,9 +352,9 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 3 - Above line (2017-2019) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2017 - 2019</div>
                       <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
                       <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital patient monitoring systems.</div>
@@ -364,11 +364,11 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 4 - Below line (2015-2017) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-accent-600 mb-2">2015 - 2017</div>
                       <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
                       <div className="text-sm text-gray-600">Led design team of 4 for lawyer/client case management platform with AI chatbot.</div>
@@ -376,9 +376,9 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Timeline Item 5 - Above line (2014-2015) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2014 - 2015</div>
                       <div className="text-gray-900 font-semibold mb-2">UX Architect, Piksel (AT&T)</div>
                       <div className="text-sm text-gray-600">Designed video streaming platform UX for AT&T's enterprise customers and content management systems.</div>
@@ -389,11 +389,11 @@ export const AboutPage: React.FC = () => {
 
                   
                   {/* Timeline Item 6 - Below line (2009-2014) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
                     {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max min-w-[288px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-400 mb-2">2009 - 2014</div>
                       <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
                       <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
@@ -401,7 +401,7 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
                   {/* Timeline Item 7 - Above line (2010) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '200px' }}>
           {/* Mobile Horizontal Timeline with Hidden Scrollbar */}
           <div className="lg:hidden">
             {/* Mobile horizontal scrolling container */}
@@ -420,21 +420,21 @@ export const AboutPage: React.FC = () => {
               `}</style>
               
               {/* Mobile timeline container with minimum width */}
-              <div className="relative min-w-[1400px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+              <div className="relative min-w-[2000px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
                 {/* Timeline line for mobile */}
                 <div 
                   className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
                   style={{ 
-                    left: '80px', /* Adjusted for mobile spacing */
-                    right: '80px'
+                    left: '90px', /* Adjusted for mobile spacing */
+                    right: '90px'
                   }}
                 ></div>
                 
-                {/* Mobile timeline items */}
-                <div className="flex justify-between w-full">
+                {/* Mobile timeline items with fixed 250px gaps */}
+                <div className="flex w-full" style={{ gap: '200px' }}>
                   {/* Mobile Timeline Item 1 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-1">2024 - Present</div>
                       <div className="text-gray-900 font-semibold mb-1">Independent Consultant</div>
                       <div className="text-gray-600">Strategic design consulting</div>
@@ -443,9 +443,9 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Mobile Timeline Item 2 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
                     <div className="bg-secondary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-secondary-600 mb-1">2019 - 2024</div>
                       <div className="text-gray-900 font-semibold mb-1">Head of Product & Design</div>
                       <div className="text-gray-600">Pluralsight Flow</div>
@@ -453,8 +453,8 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Mobile Timeline Item 3 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-1">2017 - 2019</div>
                       <div className="text-gray-900 font-semibold mb-1">Staff UX Designer</div>
                       <div className="text-gray-600">Qualcomm Life</div>
@@ -463,9 +463,9 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Mobile Timeline Item 4 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
                     <div className="bg-accent-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-accent-600 mb-1">2015 - 2017</div>
                       <div className="text-gray-900 font-semibold mb-1">Design Manager</div>
                       <div className="text-gray-600">Neatly</div>
@@ -473,18 +473,19 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Mobile Timeline Item 5 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-1">2014 - 2015</div>
                       <div className="text-gray-900 font-semibold mb-1">UX Architect</div>
                       <div className="text-gray-600">Piksel (AT&T)</div>
                     </div>
                     <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
-                  {/* Mobile Timeline Item 5 */}
-                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
+
+                  {/* Mobile Timeline Item 6 */}
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-400 mb-1">2009 - 2014</div>
                       <div className="text-gray-900 font-semibold mb-1">Lead UX Designer/PM</div>
                       <div className="text-gray-600">Websense</div>
@@ -492,8 +493,8 @@ export const AboutPage: React.FC = () => {
                   </div>
 
                   {/* Mobile Timeline Item 7 */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '180px' }}>
-                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-400 mb-1">2010</div>
                       <div className="text-gray-900 font-semibold mb-1">Cognitive Science</div>
                       <div className="text-gray-600">UC San Diego</div>
@@ -504,14 +505,7 @@ export const AboutPage: React.FC = () => {
               </div>
             </div>
           </div>
-       </div>
-            </div>
-          </div>
         </div>
-          </div>
-        </div>
-        
-            </section>
 
       {/* Call to Action Section */}
       <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
