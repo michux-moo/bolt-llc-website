@@ -316,17 +316,17 @@ export const AboutPage: React.FC = () => {
               
               {/* Timeline container with minimum width to ensure horizontal scrolling */}
               <div className="relative min-w-[2500px] min-h-[500px] flex items-center" style={{ marginLeft: '50px', paddingRight: '50px' }}>
-                {/* Timeline line positioned to start at first dot and end at last dot */}
-                <div 
-                  className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
-                  style={{ 
-                    left: '144px',
-                    right: '328px'
-                  }}
-                ></div>
-                
                 {/* Timeline items with fixed 250px gaps between cards */}
-                <div className="flex w-full" style={{ gap: '50px' }}>
+                <div className="relative flex w-full" style={{ gap: '50px' }}>
+                  {/* Timeline line positioned to start at first dot and end at last dot */}
+                  <div 
+                    className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
+                    style={{ 
+                      left: '144px',
+                      right: '144px'
+                    }}
+                  ></div>
+                  
                   {/* Timeline Item 1 - Above line (2024-Present) */}
                   <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
