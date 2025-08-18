@@ -268,7 +268,7 @@ export const AboutPage: React.FC = () => {
                 <Lightbulb className="w-8 h-8 text-secondary-400 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-2xl font-bold text-white mb-4">My experience building</h3>
-                  <p className="text-lg text-gray-200 mb-4 leading-relaxed">
+                  <p className="text-lg text-gray-300 mb-4 leading-relaxed">
                     My experience with AI goes beyond theoretical knowledge. I actively build and prototype with cutting-edge AI technologies, 
                     understanding both their potential and limitations. This hands-on approach allows me to guide teams in making informed 
                     decisions about AI integration that deliver real business value.
