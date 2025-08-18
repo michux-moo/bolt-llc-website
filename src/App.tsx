@@ -135,7 +135,7 @@ function App() {
           
           <div className="grid md:grid-cols-2 gap-8">
             {services.map((service, index) => (
-              <div key={index} className="bg-gray-700 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-shadow border border-gray-200">
+              <div key={index} className="bg-gray-700 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-shadow border border-gray-900">
                 <div className="text-primary-50 mb-4">
                   {service.icon}
                 </div>
