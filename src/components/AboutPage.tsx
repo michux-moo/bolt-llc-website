@@ -289,69 +289,89 @@ export const AboutPage: React.FC = () => {
       </section>
 
       {/* Career Path Section - Horizontal Timeline */}
-      <section className="py-20 bg-gradient-to-br from-gray-300 to-neutral-300">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-gray-900 mb-16 text-center">Career Path</h2>
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100 overflow-hidden">
+        {/* Section Title - Centered with standard container */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
+          <h2 className="text-4xl font-bold text-gray-900 text-center">Career Path</h2>
+        </div>
+        
+        {/* Full-width timeline container */}
+        <div className="w-full">
+          {/* Desktop Horizontal Timeline - Full Width */}
+          <div className="hidden lg:block">
+            {/* Timeline container with 50px left margin and proper spacing */}
+            <div className="relative" style={{ marginLeft: '50px', paddingRight: '50px' }}>
+              {/* Timeline items container with precise spacing */}
+              <div className="flex items-center justify-between min-h-[400px]">
+                {/* Continuous timeline line spanning from first to last dot */}
+                <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"></div>
             
-            {/* Desktop Horizontal Timeline */}
-            <div className="hidden lg:block">
-              <div className="relative overflow-x-auto pb-8">
-                <div className="flex items-center min-w-max space-x-16 px-8">
-                  {/* Timeline Line */}
-                  <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2"></div>
-                  
-                  {/* Timeline Items */}
-                  <div className="relative flex flex-col items-center">
-                    <div className="bg-primary-500 w-4 h-4 rounded-full border-4 border-dark-900 z-10 mb-4"></div>
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center">
-                      <div className="font-bold text-primary-300 mb-2">2024 - Present</div>
-                      <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
-                      <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
-                    </div>
+                {/* Timeline Item 1 - Above line (2024-Present) */}
+                <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                  {/* Card positioned above the line */}
+                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center mb-8">
+                    <div className="font-bold text-primary-600 mb-2">2024 - Present</div>
+                    <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
+                    <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
                   </div>
+                  {/* Dot positioned exactly on the timeline line */}
+                  <div className="bg-primary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 transform -translate-y-1/2"></div>
+                </div>
 
-                  <div className="relative flex flex-col items-center">
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center mb-4">
-                      <div className="font-bold text-secondary-300 mb-2">2019 - 2024</div>
-                      <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
-                      <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision, scaled company operations.</div>
-                    </div>
-                    <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-10"></div>
+                {/* Timeline Item 2 - Below line (2019-2024) */}
+                <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                  {/* Dot positioned exactly on the timeline line */}
+                  <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 transform -translate-y-1/2"></div>
+                  {/* Card positioned below the line */}
+                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center mt-8">
+                    <div className="font-bold text-secondary-600 mb-2">2019 - 2024</div>
+                    <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
+                    <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision, scaled company operations.</div>
                   </div>
+                </div>
 
-                  <div className="relative flex flex-col items-center">
-                    <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-gray-50 z-10 mb-4"></div>
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center">
-                      <div className="font-bold text-teal-300 mb-2">2017 - 2019</div>
-                      <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
-                      <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital patient monitoring systems.</div>
-                    </div>
+                {/* Timeline Item 3 - Above line (2017-2019) */}
+                <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                  {/* Card positioned above the line */}
+                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center mb-8">
+                    <div className="font-bold text-teal-600 mb-2">2017 - 2019</div>
+                    <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
+                    <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital patient monitoring systems.</div>
                   </div>
+                  {/* Dot positioned exactly on the timeline line */}
+                  <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 transform -translate-y-1/2"></div>
+                </div>
 
-                  <div className="relative flex flex-col items-center">
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center mb-4">
-                      <div className="font-bold text-accent-300 mb-2">2015 - 2017</div>
-                      <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
-                      <div className="text-sm text-gray-600">Led design team of 4 for lawyer/client case management platform with AI chatbot.</div>
-                    </div>
-                    <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-gray-50 z-10"></div>
+                {/* Timeline Item 4 - Below line (2015-2017) */}
+                <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                  {/* Dot positioned exactly on the timeline line */}
+                  <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 transform -translate-y-1/2"></div>
+                  {/* Card positioned below the line */}
+                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center mt-8">
+                    <div className="font-bold text-accent-600 mb-2">2015 - 2017</div>
+                    <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
+                    <div className="text-sm text-gray-600">Led design team of 4 for lawyer/client case management platform with AI chatbot.</div>
                   </div>
+                </div>
 
-                  <div className="relative flex flex-col items-center">
-                    <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-10 mb-4"></div>
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 w-80 text-center">
-                      <div className="font-bold text-primary-200 mb-2">2009 - 2014</div>
-                      <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
-                      <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
-                    </div>
+                {/* Timeline Item 5 - Above line (2009-2014) */}
+                <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
+                  {/* Card positioned above the line */}
+                  <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center mb-8">
+                    <div className="font-bold text-primary-400 mb-2">2009 - 2014</div>
+                    <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
+                    <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
                   </div>
+                  {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
+                  <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 transform -translate-y-1/2"></div>
                 </div>
               </div>
             </div>
+          </div>
 
-            {/* Mobile Vertical Timeline */}
-            <div className="lg:hidden space-y-8">
+          {/* Mobile Vertical Timeline - Standard container */}
+          <div className="lg:hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="space-y-8">
               <div className="relative pl-8">
                 <div className="absolute left-0 top-0 w-4 h-4 bg-primary-500 rounded-full"></div>
                 <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-primary-500 to-secondary-500"></div>
