@@ -8,7 +8,7 @@ export const AboutPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-dark-900 text-white">
       {/* Navigation */}
-      <Navigation variant="dark" className="sticky top-0 z-50" />
+      <Navigation variant="transparent" className="sticky top-0 z-50" />
 
       {/* Hero Section */}
       <section className="py-20 bg-gradient-to-br from-primary-900 via-dark-800 to-secondary-900/20">
@@ -61,10 +61,10 @@ export const AboutPage: React.FC = () => {
             
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div className="space-y-6">
-                <p className="text-lg text-gray-300 leading-relaxed">
+                <p className="text-lg text-gray-200 leading-relaxed">
                   My approach combines iterative learning paired with user research, data-informed insights, creative design thinking practices and strategic thinking to solve complex problems. I believe the best products emerge when we work collaboratively to understand user needs and market opportunity, align those with business objectives and technology, and then iteratively deliver measurable value.
                 </p>
-                <p className="text-lg text-gray-300 leading-relaxed">
+                <p className="text-lg text-gray-200 leading-relaxed">
                   What sets me apart is my ability to craft a vision, plot a course to get there, and then execute — helping teams to be inspired to build the right things in the right way.
                 </p>
               </div> 
@@ -237,7 +237,7 @@ export const AboutPage: React.FC = () => {
                   <Zap className="w-12 h-12 text-secondary-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">AI workflow integration</h3>
-                <p className="text-gray-300">
+                <p className="text-gray-200">
                   Helping teams integrate AI tools into their daily workflows, from ideation to execution, giving PMs and designers time back, while keeping them in control as the experts and avoiding common pitfalls and risk.
                 </p>
               </div>
@@ -247,7 +247,7 @@ export const AboutPage: React.FC = () => {
                   <Code className="w-12 h-12 text-teal-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Agentic AI prototyping</h3>
-                <p className="text-gray-300">
+                <p className="text-gray-200">
                   Specializing in agentic AI prototyping for design iteration, communication, handoff, and building real applications. Sharing my lessons from using AI as a creator and as a designer on a team shipping products to customers.
                 </p>
               </div>
@@ -257,7 +257,7 @@ export const AboutPage: React.FC = () => {
                   <Rocket className="w-12 h-12 text-primary-400 mx-auto" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">Future-ready design</h3>
-                <p className="text-gray-300">
+                <p className="text-gray-200">
                   Creating products and experiences that anticipate tomorrow's technologies while solving today's problems in ways we couldn't before. It's a technology, not another chatbot.
                 </p>
               </div>
@@ -316,72 +316,72 @@ export const AboutPage: React.FC = () => {
               
               {/* Timeline container with minimum width to ensure horizontal scrolling */}
               <div className="relative min-w-[2500px] min-h-[500px] flex items-center" style={{ marginLeft: '50px', paddingRight: '50px' }}>
-                {/* Timeline line positioned to start at first dot and end at last dot */}
-                <div 
-                  className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
-                  style={{ 
-                    left: '144px',
-                    right: '144px'
-                  }}
-                ></div>
-                
                 {/* Timeline items with fixed 250px gaps between cards */}
-                <div className="flex w-full" style={{ gap: '250px' }}>
+                <div className="relative flex justify-between w-full" style={{ gap: '50px' }}>
+                  {/* Timeline line positioned to start at first dot and end at last dot */}
+                  <div 
+                    className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
+                    style={{ 
+                      left: '144px',
+                      right: '144px'
+                    }}
+                  ></div>
+                  
                   {/* Timeline Item 1 - Above line (2024-Present) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-[300px] h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-2">2024 - Present</div>
                       <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
-                      <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
+                      <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups (like SpecStory) and medTech company BD.</div>
                     </div>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-primary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
 
                   {/* Timeline Item 2 - Below line (2019-2024) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-secondary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-[380px] h-[200px] overflow-hidden">
                       <div className="font-bold text-secondary-600 mb-2">2019 - 2024</div>
-                      <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
-                      <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision, scaled company operations.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Head of Product & Design | Pluralsight Flow</div>
+                      <div className="text-sm text-gray-600">Designed for enterprise growth, transformed to product-led, designed product vision, hired and led design team, scaled research, product and design ops.</div>
                     </div>
                   </div>
 
                   {/* Timeline Item 3 - Above line (2017-2019) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-[320px] h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2017 - 2019</div>
-                      <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
-                      <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital patient monitoring systems.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Staff UX Designer | Qualcomm Life</div>
+                      <div className="text-sm text-gray-600">Researched and designed complex, highly technical data-driven workflows to admin hospital patient monitoring systems.</div>
                     </div>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
 
                   {/* Timeline Item 4 - Below line (2015-2017) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-accent-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-[300px] h-[200px] overflow-hidden">
                       <div className="font-bold text-accent-600 mb-2">2015 - 2017</div>
-                      <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
+                      <div className="text-gray-900 font-semibold mb-2">Design Manager & Founding UX Designer | Neatly</div>
                       <div className="text-sm text-gray-600">Led design team of 4 for lawyer/client case management platform with AI chatbot.</div>
                     </div>
                   </div>
 
                   {/* Timeline Item 5 - Above line (2014-2015) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-[280px] h-[200px] overflow-hidden">
                       <div className="font-bold text-teal-600 mb-2">2014 - 2015</div>
-                      <div className="text-gray-900 font-semibold mb-2">UX Architect, Piksel (AT&T)</div>
-                      <div className="text-sm text-gray-600">Designed video streaming platform UX for AT&T's enterprise customers and content management systems.</div>
+                      <div className="text-gray-900 font-semibold mb-2">UX Architect | Piksel (AT&T)</div>
+                      <div className="text-sm text-gray-600">Designed video streaming experiences, like search, live events, etc for AT&T uverse platform.</div>
                     </div>
                     {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-teal-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
@@ -389,15 +389,27 @@ export const AboutPage: React.FC = () => {
 
                   
                   {/* Timeline Item 6 - Below line (2009-2014) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', maxHeight: '300px' }}>
-                    {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
+                    {/* Dot positioned exactly on the timeline line */}
                     <div className="bg-primary-400 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                     {/* Card positioned below the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute top-8 w-[320px] h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-400 mb-2">2009 - 2014</div>
-                      <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
-                      <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, managed 9 scrum teams across 3 products.</div>
+                      <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM | Websense</div>
+                      <div className="text-sm text-gray-600">Led UX team transition to agile, built research ops, supported 9 scrum teams across 3 network security products as lead designer.</div>
                     </div>
+                  </div>
+
+                  {/* Timeline Item 7 - Above line (2010) - UC San Diego */}
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
+                    {/* Card positioned above the line */}
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-[440px] h-[200px] overflow-hidden">
+                      <div className="font-bold text-primary-600 mb-2">2010</div>
+                      <div className="text-gray-900 font-semibold mb-2">Cognitive Science, Human Computer Interaction | UC San Diego</div>
+                      <div className="text-sm text-gray-600">Lab research on learning modalities with eye tracking, ethnography, and interactive experimentation; researched and designed websites, mini-fridge, and other experiences.</div>
+                    </div>
+                    {/* Dot positioned exactly on the timeline line - this is the last dot where line terminates */}
+                    <div className="bg-primary-500 w-4 h-4 rounded-full border-4 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   </div>
                 </div>
               </div>
@@ -424,8 +436,11 @@ export const AboutPage: React.FC = () => {
               }}></style>
               
             {/* Mobile timeline container with minimum width */}
-            <div className="relative min-w-[2000px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+            <div className="relative min-h-[400px] flex items-center w-full" style={{ marginLeft: '20px', paddingRight: '20px' }}>
               {/* Timeline line for mobile */}
+
+      
+              <div className="relative flex justify-between" style={{ gap: '10px' }}>
               <div 
                 className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
                 style={{ 
@@ -434,8 +449,7 @@ export const AboutPage: React.FC = () => {
                 }}
               ></div>
                 
-              {/* Mobile timeline items with fixed 250px gaps */}
-              <div className="flex w-full" style={{ gap: '200px' }}>
+              {/* Mobile timeline items with fixed 50px gaps */}
                 {/* Mobile Timeline Item 1 */}
                 <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
@@ -500,7 +514,7 @@ export const AboutPage: React.FC = () => {
                 <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-primary-400 mb-1">2010</div>
-                    <div className="text-gray-900 font-semibold mb-1">Cognitive Science</div>
+                    <div className="text-gray-900 font-semibold mb-1">B.S. Cognitive Science</div>
                     <div className="text-gray-600">UC San Diego</div>
                   </div>
                   <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>

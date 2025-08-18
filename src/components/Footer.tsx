@@ -47,7 +47,7 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
   };
 
   return (
-    <footer className={`${getBackgroundClasses()} py-16`}>
+    <footer className={`${getBackgroundClasses()} pt-16 pb-8`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-3 gap-12">
           <div>
@@ -66,11 +66,11 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
               </a>
             </div>
             <p className={`${getTextClasses()} leading-relaxed`}>
-              Transforming product visions into reality through strategic design, coaching, and proven methodologies.
+              Transforming product visions into reality through strategic design, coaching, and proven methods.
             </p>
           </div>
-          
-          <div>
+           
+          {/* <div>
             <h3 className={`text-lg font-semibold mb-6 ${variant === 'light' ? 'text-gray-900' : 'text-white'}`}>Quick links</h3>
             <div className="space-y-3">
               <button 
@@ -87,7 +87,7 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
               </button>
               <BlogLink variant={variant === 'light' ? 'nav' : 'footer'} className="block" />
             </div>
-          </div>
+          </div> */}
           
           <div>
             <h3 className={`text-lg font-semibold mb-6 ${variant === 'light' ? 'text-gray-900' : 'text-gray-50'}`}>Get in touch</h3>
@@ -100,16 +100,19 @@ export const Footer: React.FC<FooterProps> = ({ variant = 'dark' }) => {
                 michelleheffronllc@gmail.com
               </a>
               <LinkedInLink variant={variant === 'light' ? 'nav' : 'footer'} className="block" />
+
+            </div>
+          </div>
+
               <div className="pt-4">
                 <ContactButton variant="footer" />
               </div>
-            </div>
-          </div>
+        
         </div>
         
         <div className={`border-t ${getBorderClasses()} mt-12 pt-4 text-center`}>
           <p className={getTextClasses()}>
-            © 2025 MHeffron Product and Design Consulting. All rights reserved. | Building exceptional products, one strategy at a time.
+            © 2025 Michelle Heffron LLC. All rights reserved. | Building exceptional products, one strategy at a time.
           </p>
         </div>
       </div>

@@ -15,7 +15,7 @@ export const BlogLink: React.FC<BlogLinkProps> = ({
   const baseClasses = 'transition-colors flex items-center';
   
   const variantClasses = {
-    nav: 'text-gray-600 hover:text-primary-500',
+    nav: 'text-white hover:text-secondary-500',
     footer: 'text-gray-400 hover:text-white'
   };
 

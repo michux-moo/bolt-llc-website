@@ -63,12 +63,12 @@ function App() {
   ];
 
   const companies = [
-    { name: "Company One", description: "Leading technology company focused on innovative solutions" },
-    { name: "Company Two", description: "Global consulting firm specializing in digital transformation" }
+    { name: "SpecStory", description: "Designing new ways of working for folks using AI coding within their workflow, designing for AI in our product, and using AI to prototype as a team." },
+    { name: "BD", description: "Lead designer, helping this medTech company modernize their offerings." }
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gray-900">
       {/* Navigation */}
       <Navigation variant="transparent" className="fixed w-full top-0 z-50" />
 
@@ -76,7 +76,7 @@ function App() {
       <Hero />
 
       {/* About Section */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
+      <section className="py-20 bg-gradient-to-br from-gray-300 to-neutral-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">About me</h2>
@@ -124,23 +124,23 @@ function App() {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-dark-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">How I can help</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <h2 className="text-4xl font-bold text-gray-50 mb-4">How I can help</h2>
+            <p className="text-xl text-gray-100 max-w-3xl mx-auto">
               Four key ways I support businesses and teams in creating exceptional products and experiences
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-8">
             {services.map((service, index) => (
-              <div key={index} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-shadow border border-gray-200">
-                <div className="text-primary-500 mb-4">
+              <div key={index} className="bg-gray-700/80 p-8 rounded-2xl shadow-sm hover:shadow-lg transition-shadow border border-primary-500/20">
+                <div className="text-primary-50 mb-4">
                   {service.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">{service.title}</h3>
-                <p className="text-gray-600 text-md leading-relaxed">{service.description}</p>
+                <h3 className="text-2xl font-bold text-gray-50 mb-4">{service.title}</h3>
+                <p className="text-gray-100 text-md leading-relaxed">{service.description}</p>
               </div>
             ))}
           </div>
@@ -174,7 +174,7 @@ function App() {
       */}
 
       {/* Portfolio Section */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-neutral-100">
+      <section className="py-20 bg-gradient-to-br from-gray-300 to-neutral-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">Companies I've worked with</h2>
