@@ -437,7 +437,7 @@ export const AboutPage: React.FC = () => {
               {/* Mobile timeline items with fixed 250px gaps */}
               <div className="flex w-full" style={{ gap: '200px' }}>
                 {/* Mobile Timeline Item 1 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-primary-600 mb-1">2024 - Present</div>
                     <div className="text-gray-900 font-semibold mb-1">Independent Consultant</div>
@@ -447,7 +447,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 {/* Mobile Timeline Item 2 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-secondary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-secondary-600 mb-1">2019 - 2024</div>
@@ -457,7 +457,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 {/* Mobile Timeline Item 3 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-teal-600 mb-1">2017 - 2019</div>
                     <div className="text-gray-900 font-semibold mb-1">Staff UX Designer</div>
@@ -467,7 +467,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 {/* Mobile Timeline Item 4 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-accent-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-accent-600 mb-1">2015 - 2017</div>
@@ -477,7 +477,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 {/* Mobile Timeline Item 5 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-teal-600 mb-1">2014 - 2015</div>
                     <div className="text-gray-900 font-semibold mb-1">UX Architect</div>
@@ -487,7 +487,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 {/* Mobile Timeline Item 6 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-primary-400 mb-1">2009 - 2014</div>
@@ -497,7 +497,7 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 {/* Mobile Timeline Item 7 */}
-                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '200px' }}>
+                <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '180px', maxHeight: '300px' }}>
                   <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs w-max min-w-[180px] max-h-[200px] overflow-hidden">
                     <div className="font-bold text-primary-400 mb-1">2010</div>
                     <div className="text-gray-900 font-semibold mb-1">Cognitive Science</div>
