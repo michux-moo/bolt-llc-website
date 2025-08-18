@@ -415,7 +415,6 @@ export const AboutPage: React.FC = () => {
                 </div>
               </div>
           
-          </div>
 
           {/* Mobile Horizontal Timeline with Hidden Scrollbar */}
           <div className="lg:hidden">
