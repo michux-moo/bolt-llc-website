@@ -328,7 +328,7 @@ export const AboutPage: React.FC = () => {
                 {/* Timeline items with fixed 250px gaps between cards */}
                 <div className="flex w-full" style={{ gap: '250px' }}>
                   {/* Timeline Item 1 - Above line (2024-Present) */}
-                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
+                  <div className="relative flex flex-col items-center flex-shrink-0" style={{ width: '240px' }}>
                     {/* Card positioned above the line */}
                     <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[300px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-2">2024 - Present</div>
