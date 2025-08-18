@@ -497,7 +497,7 @@ export const AboutPage: React.FC = () => {
        </div>
             </div>
           </div>
-          
+        </div>
             </section>
 
       {/* Call to Action Section */}
