@@ -26,7 +26,7 @@ export const ServicesPage: React.FC = () => {
     {
       icon: <Zap className="w-8 h-8" />,
       title: "AI integration & workflow",
-      description: "I've crafted visions with AI, delivered products with ML and AI, and integrated AI in my design workflow as an individual and within a team. I've built products from zero-production with agentic AI coding, and have many lessons learned. Instead of asking your team to play with AI and then see how it goes, kick start using AI while avoiding some of the key pitfalls that lead to time sink, frustration, and risk. Help non-engineers begin using AI within their workflow and teams, especially agentic AI prototyping. Start tackling how to create and design with AI for the future, not just today's chatbot."
+      description: "I've crafted visions with AI, delivered products with ML and AI, and integrated AI in my design workflow as an individual and within a team. I've built products from zero-production with agentic AI coding, and have many lessons learned. Instead of asking your team to play with AI and see how it goes, kick start using AI while avoiding some of the key pitfalls that lead to time sink, frustration, and risk. Instead of asking them to figure out how to build an AI-first product, use a process that keeps business and user problems at the center while incorporating AI as the technology to push your product to the forefront. Start tackling how to create and design with AI for the future, not just today's chatbot."
     }
   ];
 
