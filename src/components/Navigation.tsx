@@ -17,7 +17,7 @@ export const Navigation: React.FC<NavigationProps> = ({
   const getBaseClasses = () => {
     switch (variant) {
       case 'transparent':
-        return 'bg-black/50 backdrop-blur-lg border-b border-white/80';
+        return 'bg-black/50 backdrop-blur-lg border-b border-dark-800/20';
       case 'dark':
         return 'bg-dark-900/95 backdrop-blur-md border-b border-primary-500/20';
       default:
