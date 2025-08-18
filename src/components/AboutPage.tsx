@@ -330,7 +330,7 @@ export const AboutPage: React.FC = () => {
                   {/* Timeline Item 1 - Above line (2024-Present) */}
                   <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] max-h-[500px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max min-w-[288px] h-[500px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-2">2024 - Present</div>
                       <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
                       <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer. Working with AI startups and healthcare companies.</div>
