@@ -403,7 +403,7 @@ export const AboutPage: React.FC = () => {
                   {/* Timeline Item 7 - Above line (2010) - UC San Diego */}
                   <div className="relative flex flex-col items-center flex-shrink-0" style={{ minWidth: '288px', height: '500px' }}>
                     {/* Card positioned above the line */}
-                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max w-[300px] h-[200px] overflow-hidden">
+                    <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-8 w-max w-[400px] h-[200px] overflow-hidden">
                       <div className="font-bold text-primary-600 mb-2">2010</div>
                       <div className="text-gray-900 font-semibold mb-2">Cognitive Science, Human Computer Interaction | UC San Diego</div>
                       <div className="text-sm text-gray-600">Lab research on learning modalities with eye tracking, ethnography, and interactive experimentation; researched and designed websites, mini-fridge, and other experiences.</div>
