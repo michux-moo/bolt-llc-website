@@ -436,11 +436,11 @@ export const AboutPage: React.FC = () => {
               }}></style>
               
             {/* Mobile timeline container with minimum width */}
-            <div className="relative min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+            <div className="relative min-h-[400px] flex items-center w-full" style={{ marginLeft: '20px', paddingRight: '20px' }}>
               {/* Timeline line for mobile */}
 
       
-              <div className="relative flex justify-between w-full" style={{ gap: '10px' }}>
+              <div className="relative flex justify-between" style={{ gap: '10px' }}>
               <div 
                 className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
                 style={{ 
