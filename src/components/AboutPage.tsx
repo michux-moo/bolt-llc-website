@@ -297,16 +297,35 @@ export const AboutPage: React.FC = () => {
         
         {/* Full-width timeline container */}
         <div className="w-full">
-          {/* Desktop Horizontal Timeline - Full Width */}
+          {/* Desktop Horizontal Timeline - Full Width with Hidden Scrollbar */}
           <div className="hidden lg:block">
-            {/* Timeline container with 50px left margin and proper spacing */}
-            <div className="relative" style={{ marginLeft: '50px', paddingRight: '50px' }}>
-              {/* Timeline container with proper height for cards above and below */}
-              <div className="relative min-h-[500px] flex items-center">
-                {/* Continuous timeline line spanning from first to last dot */}
-                <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"></div>
+            {/* Horizontal scrolling container with hidden scrollbar */}
+            <div 
+              className="overflow-x-auto scrollbar-hide"
+              style={{ 
+                scrollbarWidth: 'none', /* Firefox */
+                msOverflowStyle: 'none', /* IE and Edge */
+              }}
+            >
+              {/* Hide scrollbar for WebKit browsers */}
+              <style jsx>{`
+                .scrollbar-hide::-webkit-scrollbar {
+                  display: none;
+                }
+              `}</style>
+              
+              {/* Timeline container with minimum width to ensure horizontal scrolling */}
+              <div className="relative min-w-[1400px] min-h-[500px] flex items-center" style={{ marginLeft: '50px', paddingRight: '50px' }}>
+                {/* Timeline line positioned to start at first dot and end at last dot */}
+                <div 
+                  className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
+                  style={{ 
+                    left: '140px', /* Position to align with first dot center */
+                    right: '140px' /* Position to align with last dot center */
+                  }}
+                ></div>
                 
-                {/* Timeline items positioned with equal spacing */}
+                {/* Timeline items positioned with equal spacing across minimum width */}
                 <div className="flex justify-between w-full">
                   {/* Timeline Item 1 - Above line (2024-Present) */}
                   <div className="relative flex flex-col items-center" style={{ width: '280px' }}>
@@ -372,55 +391,85 @@ export const AboutPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Mobile Vertical Timeline - Standard container */}
-          <div className="lg:hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="space-y-8">
-              <div className="relative pl-8">
-                <div className="absolute left-0 top-0 w-4 h-4 bg-primary-500 rounded-full"></div>
-                <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-primary-500 to-secondary-500"></div>
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
-                  <div className="font-bold text-primary-300 mb-2">2024 - Present</div>
-                  <div className="text-gray-900 font-semibold mb-2">Independent Consultant</div>
-                  <div className="text-sm text-gray-600">Strategic design consulting, product leadership, and AI explorer.</div>
-                </div>
-              </div>
+          {/* Mobile Horizontal Timeline with Hidden Scrollbar */}
+          <div className="lg:hidden">
+            {/* Mobile horizontal scrolling container */}
+            <div 
+              className="overflow-x-auto scrollbar-hide px-4"
+              style={{ 
+                scrollbarWidth: 'none', /* Firefox */
+                msOverflowStyle: 'none', /* IE and Edge */
+              }}
+            >
+              {/* Hide scrollbar for WebKit browsers */}
+              <style jsx>{`
+                .scrollbar-hide::-webkit-scrollbar {
+                  display: none;
+                }
+              `}</style>
+              
+              {/* Mobile timeline container with minimum width */}
+              <div className="relative min-w-[800px] min-h-[400px] flex items-center" style={{ marginLeft: '20px', paddingRight: '20px' }}>
+                {/* Timeline line for mobile */}
+                <div 
+                  className="absolute top-1/2 h-0.5 bg-gradient-to-r from-primary-500 to-secondary-500 transform -translate-y-1/2 z-10"
+                  style={{ 
+                    left: '80px', /* Adjusted for mobile spacing */
+                    right: '80px'
+                  }}
+                ></div>
+                
+                {/* Mobile timeline items */}
+                <div className="flex justify-between w-full">
+                  {/* Mobile Timeline Item 1 */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                      <div className="font-bold text-primary-600 mb-1">2024 - Present</div>
+                      <div className="text-gray-900 font-semibold mb-1">Independent Consultant</div>
+                      <div className="text-gray-600">Strategic design consulting</div>
+                    </div>
+                    <div className="bg-primary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  </div>
 
-              <div className="relative pl-8">
-                <div className="absolute left-0 top-0 w-4 h-4 bg-secondary-500 rounded-full"></div>
-                <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-secondary-500 to-teal-500"></div>
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
-                  <div className="font-bold text-secondary-300 mb-2">2019 - 2024</div>
-                  <div className="text-gray-900 font-semibold mb-2">Head of Product & Design, Pluralsight Flow</div>
-                  <div className="text-sm text-gray-600">Led design team, transformed to product-led, designed product vision.</div>
-                </div>
-              </div>
+                  {/* Mobile Timeline Item 2 */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-secondary-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
+                      <div className="font-bold text-secondary-600 mb-1">2019 - 2024</div>
+                      <div className="text-gray-900 font-semibold mb-1">Head of Product & Design</div>
+                      <div className="text-gray-600">Pluralsight Flow</div>
+                    </div>
+                  </div>
 
-              <div className="relative pl-8">
-                <div className="absolute left-0 top-0 w-4 h-4 bg-teal-500 rounded-full"></div>
-                <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-teal-500 to-accent-500"></div>
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
-                  <div className="font-bold text-teal-300 mb-2">2017 - 2019</div>
-                  <div className="text-gray-900 font-semibold mb-2">Staff UX Designer, Qualcomm Life</div>
-                  <div className="text-sm text-gray-600">Designed complex data-driven workflows for hospital systems.</div>
-                </div>
-              </div>
+                  {/* Mobile Timeline Item 3 */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                      <div className="font-bold text-teal-600 mb-1">2017 - 2019</div>
+                      <div className="text-gray-900 font-semibold mb-1">Staff UX Designer</div>
+                      <div className="text-gray-600">Qualcomm Life</div>
+                    </div>
+                    <div className="bg-teal-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  </div>
 
-              <div className="relative pl-8">
-                <div className="absolute left-0 top-0 w-4 h-4 bg-accent-500 rounded-full"></div>
-                <div className="absolute left-2 top-4 w-0.5 h-full bg-gradient-to-b from-accent-500 to-primary-400"></div>
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
-                  <div className="font-bold text-accent-300 mb-2">2015 - 2017</div>
-                  <div className="text-gray-900 font-semibold mb-2">Design Manager, Neatly</div>
-                  <div className="text-sm text-gray-600">Led design team for lawyer/client case management platform.</div>
-                </div>
-              </div>
+                  {/* Mobile Timeline Item 4 */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-accent-500 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute top-6 text-xs">
+                      <div className="font-bold text-accent-600 mb-1">2015 - 2017</div>
+                      <div className="text-gray-900 font-semibold mb-1">Design Manager</div>
+                      <div className="text-gray-600">Neatly</div>
+                    </div>
+                  </div>
 
-              <div className="relative pl-8">
-                <div className="absolute left-0 top-0 w-4 h-4 bg-primary-400 rounded-full"></div>
-                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
-                  <div className="font-bold text-primary-200 mb-2">2009 - 2014</div>
-                  <div className="text-gray-900 font-semibold mb-2">Lead UX Designer/PM, Websense</div>
-                  <div className="text-sm text-gray-600">Led UX team transition to agile, managed 9 scrum teams.</div>
+                  {/* Mobile Timeline Item 5 */}
+                  <div className="relative flex flex-col items-center" style={{ width: '160px' }}>
+                    <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-200 text-center absolute bottom-6 text-xs">
+                      <div className="font-bold text-primary-400 mb-1">2009 - 2014</div>
+                      <div className="text-gray-900 font-semibold mb-1">Lead UX Designer/PM</div>
+                      <div className="text-gray-600">Websense</div>
+                    </div>
+                    <div className="bg-primary-400 w-3 h-3 rounded-full border-2 border-gray-50 z-20 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -428,6 +477,20 @@ export const AboutPage: React.FC = () => {
         </div>
       </section>
 
+      {/* Call to Action Section */}
+      <section className="py-20 bg-gradient-to-br from-primary-900 to-secondary-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h2 className="text-4xl font-bold text-white mb-6">Ready to transform your product vision?</h2>
+            <p className="text-xl text-gray-200 mb-8 max-w-3xl mx-auto leading-relaxed">
+              Let's discuss how strategic design thinking and proven methodologies can help your team create exceptional products that users love and businesses can scale.
+            </p>
+            <ContactButton variant="dark" className="text-xl px-10 py-5">
+              Start the conversation
+            </ContactButton>
+          </div>
+        </div>
+      </section>
 
       {/* Footer */}
       <Footer variant="dark" />
